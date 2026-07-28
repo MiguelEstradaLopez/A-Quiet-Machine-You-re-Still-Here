@@ -1,0 +1,14 @@
+# Ignorar librerías descargadas y carpetas pesadas
+/mods/
+/saves/
+/logs/
+/crash-reports/
+/resourcepacks/
+/shaderpacks/
+/.fabric/
+/.mixin.out/
+
+# Ignorar archivos del sistema operativo y de Java
+.DS_Store
+Thumbs.db
+*.jar

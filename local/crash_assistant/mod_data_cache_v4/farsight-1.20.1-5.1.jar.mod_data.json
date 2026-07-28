@@ -1,0 +1,1 @@
+{"jarName":"farsight-1.20.1-5.1.jar","modId":"farsight_view","name":"Farsight mod","version":"1.20.1-5.1","mixinConfigs":["farsight.mixins.json"],"jarJarMods":[{"jarName":"jctools-core-4.0.6.jar","mixinConfigs":[],"jarJarMods":[],"pathFromJarJar":"/META-INF/jarjar/"}],"curseForgeHash":3668389662,"modrinthHash":"9bd3c630b74109fe9f0d2aca9266725092c461c1"}

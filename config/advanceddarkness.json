@@ -1,0 +1,6 @@
+{
+  "dayFogDistance": 8.0,
+  "nightFogDistance": 4.0,
+  "renderDistance": 10,
+  "dynamicLightEnabled": true
+}
