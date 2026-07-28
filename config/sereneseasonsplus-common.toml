@@ -6,10 +6,10 @@
 [snowPillerAndReplacer]
 	#Tick interval for snow pillers in ticks. Default is 20 (1 second).
 	#Range: > 1
-	tickSnowPiller = 20
+	tickSnowPiller = 40
 	#Tick interval for snow replacer in ticks. Default is 20 (1 second).
 	#Range: > 1
-	tickSnowReplacer = 100
+	tickSnowReplacer = 200
 
 [snowstorm]
 	#Enable snowstorm mode which increases snow pilling intensity.

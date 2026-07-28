@@ -7,7 +7,7 @@
 	soundRadius = 15
 	#Interval in ticks for checking for blocks, starts at the player and goes out in an expanding circle.
 	#Range: 1 ~ 200
-	soundInterval = 2
+	soundInterval = 4
 	#Amount of blocks that will be playing rain sounds per layer.
 	#Range: 1 ~ 64
 	maxSoundsPerCycle = 2
