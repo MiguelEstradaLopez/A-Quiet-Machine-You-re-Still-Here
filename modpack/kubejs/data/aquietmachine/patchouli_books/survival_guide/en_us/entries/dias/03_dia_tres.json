@@ -1,0 +1,26 @@
+{
+  "name": "Cobre, Chispa y Manos Libres",
+  "icon": "minecraft:copper_ingot",
+  "category": "aquietmachine:dias",
+  "sortnum": 2,
+  "advancement": null,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "El hierro pesaba más de lo que valía esperarlo. El cobre estaba en todas partes, casi burlándose de mí por no haberlo tocado antes. No es tan fuerte. Pero estaba ahí, y yo no tenía tiempo de ser exigente."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Con pedernal y algo de piedra até algo que hace ruido y mata. El primer disparo casi me revienta las manos. El segundo ya sabía cómo sostenerlo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "También encontré la forma de cargar todo sin usar los brazos — cuero para la espalda, un farol colgado en la cintura. No sé quién pensó en eso primero. Solo sé que las manos libres son la diferencia entre reaccionar a tiempo o no."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "antiqueatlas:empty_antique_atlas",
+      "text": "Tracé un mapa esa tarde, con lo que tenía a mano: cuero curtido, un poco de papel, tinta de calamar, y algo de hierro para el marco. No mucho, pero suficiente para no perderme dos veces en el mismo sitio."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Lo Que Ya No Se Cae",
+  "icon": "minecraft:copper_block",
+  "category": "aquietmachine:dias",
+  "sortnum": 3,
+  "advancement": null,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "La base aguanta mejor. No brilla, no impresiona a nadie, pero ya no se moja por dentro cuando llueve, y eso alcanza. Seguí con cobre — engranajes pequeños, cosas que giran solas si las dejas encendidas."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Empecé a notar algo raro en la radio vieja que encontré tirada cerca de una estructura. A veces suelta un ruido que no es ruido — más bien un silencio con forma. No la toqué de más. Solo la dejé ahí, escuchando."
+    }
+  ]
+}

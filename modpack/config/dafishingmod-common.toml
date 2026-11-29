@@ -1,0 +1,45 @@
+
+[biome]
+	#If true, fishing is restricted to allowed biome types (ocean, river, and optionally beach/swamp)
+	enableRestriction = true
+	#Allow fishing in beach biomes
+	allowBeach = true
+	#Allow fishing in swamp biomes
+	allowSwamp = false
+	#Allow fishing in stony shore biomes
+	allowStonyShore = true
+	#Base sea level. Vanilla overworld sea level is 63.
+	#Range: 0 ~ 320
+	seaLevel = 63
+	#Additional blocks above sea level where fishing is still allowed. Covers beachside pools and slight elevation.
+	#Range: 0 ~ 50
+	seaLevelTolerance = 4
+
+[depletion]
+	#Time window in minutes for tracking catches in an area. Catches older than this are forgotten. (120 min = 6 in-game days)
+	#Range: 1 ~ 1440
+	windowMinutes = 180
+	#Radius in blocks around a catch that contributes to area depletion
+	#Range: 8 ~ 256
+	radius = 64
+	#Effective weighted catch score at which an area is considered fully depleted. Higher values require more fishing to deplete an area.
+	#Range: 1.0 ~ 200.0
+	maxScore = 10.0
+	#Minimum catch probability when an area is fully depleted (0.0 to 1.0)
+	#Range: 0.0 ~ 1.0
+	minProbability = 0.0
+
+[quality]
+	#Grid spacing in blocks for fishing quality regions. Larger = broader quality zones.
+	#Range: 64 ~ 2048
+	regionSize = 256
+	#Minimum fishing quality any area can have (0.0 to 1.0). Higher = less variation.
+	#Range: 0.0 ~ 1.0
+	minimum = 0.3
+
+[feedback]
+	#Show action bar messages when a catch fails
+	showMessages = true
+	#Enable debug logging and detailed action bar messages showing quality, depletion, and probability values
+	debugMode = false
+

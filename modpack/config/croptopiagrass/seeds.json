@@ -1,0 +1,6 @@
+{
+  "enabled": true,
+  "default_drop_chance": 0.005,
+  "default_biome_tag": "minecraft:is_overworld",
+  "seed_overrides": {}
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Engranajes Que No Giran Solos",
+  "icon": "create:cogwheel",
+  "category": "aquietmachine:industria",
+  "sortnum": 1,
+  "advancement": null,
+  "pages": [
+    { "type": "patchouli:text", "text": "Hay ruedas dentadas oxidándose por todas partes, como si alguien hubiera empezado algo grande y luego, sin más, se hubiera detenido a mitad de camino." },
+    { "type": "patchouli:text", "text": "Un eje conectado a una rueda hace que la rueda gire. No es más complicado que eso, al principio." }
+  ]
+}

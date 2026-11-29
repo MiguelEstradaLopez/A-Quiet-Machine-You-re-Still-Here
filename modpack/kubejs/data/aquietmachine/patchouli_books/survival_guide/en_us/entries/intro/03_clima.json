@@ -1,0 +1,12 @@
+{
+  "name": "El Cielo No Pide Permiso",
+  "icon": "minecraft:water_bucket",
+  "category": "aquietmachine:intro",
+  "sortnum": 2,
+  "advancement": null,
+  "pages": [
+    { "type": "patchouli:text", "text": "El frío no espera a que estés listo. Tampoco la sed, ni las tormentas que llegan sin avisar y se quedan más de lo que cualquiera querría." },
+    { "type": "patchouli:text", "text": "Encontré a alguien una vez que había dejado de beber agua durante días, convencido de que aguantaría un poco más. No aguantó.$(br2)No hay heroísmo en eso. Solo terquedad." },
+    { "type": "patchouli:text", "text": "Guarda algo de abrigo. Guarda algo de agua. No porque el mundo vaya a premiarte por prevenido — no lo hará — sino porque tú vas a necesitarlo." }
+  ]
+}

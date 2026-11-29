@@ -1,0 +1,10 @@
+{
+  "name": "Un Mapa Que Alguien Trazó",
+  "icon": "minecraft:map",
+  "category": "aquietmachine:industria",
+  "sortnum": 0,
+  "advancement": null,
+  "pages": [
+    { "type": "patchouli:text", "text": "Alguien encontró la forma de trazar mapas con cuero, papel y lo que tuviera a mano. No sé quién fue. Solo quedó el método." }
+  ]
+}

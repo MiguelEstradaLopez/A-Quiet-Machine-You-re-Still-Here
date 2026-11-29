@@ -1,0 +1,18 @@
+# A Quiet Machine - Dangerous Structures Config
+# Impide hordas y mantiene apariciones en estructuras entre 2 y 4
+
+[general]
+	enabled = true
+	autoDetectStructures = true
+	includeVillages = false
+
+[spawning]
+	periodicSpawningEnabled = true
+	periodicSpawnCap = 3
+	packSpawning = false
+	maxPackSize = 1
+	scaleCapByStructureSize = false
+	maxScaledCap = 4
+	initialPopulationEnabled = true
+	initialPopulationMin = 2
+	initialPopulationMax = 4

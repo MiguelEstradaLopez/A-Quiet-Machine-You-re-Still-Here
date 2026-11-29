@@ -1,0 +1,62 @@
+[
+  {
+    "mindaycount": 0,
+    "maxdaycount": 0,
+    "hostile": true,
+    "result": "deny"
+  },
+  {
+    "mindaycount": 1,
+    "maxdaycount": 1,
+    "hostile": true,
+    "minlight": 1,
+    "result": "deny"
+  },
+  {
+    "mindaycount": 2,
+    "maxdaycount": 2,
+    "hostile": true,
+    "minlight": 6,
+    "result": "deny"
+  },
+  {
+    "mob": "whispering_spirits:whispering_spirit",
+    "maxcount": {
+      "amount": 1,
+      "perchunk": true
+    },
+    "result": "deny"
+  },
+  { "mob": "minecraft:skeleton", "result": "deny" },
+  { "mob": "minecraft:creeper", "result": "deny" },
+  { "mob": "minecraft:spider", "result": "deny" },
+  { "mob": "minecraft:cave_spider", "result": "deny" },
+  { "mob": "minecraft:witch", "result": "deny" },
+  { "mob": "minecraft:enderman", "result": "deny" },
+  { "mob": "minecraft:slime", "result": "deny" },
+  { "mob": "minecraft:phantom", "result": "deny" },
+  { "mob": "minecraft:drowned", "result": "deny" },
+  { "mob": "minecraft:husk", "result": "deny" },
+  { "mob": "minecraft:stray", "result": "deny" },
+  { "mob": "minecraft:pillager", "result": "deny" },
+  { "mob": "minecraft:vindicator", "result": "deny" },
+  { "mob": "minecraft:evoker", "result": "deny" },
+  { "mob": "minecraft:ravager", "result": "deny" },
+  { "mob": "minecraft:blaze", "result": "deny" },
+  { "mob": "minecraft:ghast", "result": "deny" },
+  { "mob": "minecraft:wither_skeleton", "result": "deny" },
+  { "mob": "minecraft:piglin", "result": "deny" },
+  { "mob": "minecraft:piglin_brute", "result": "deny" },
+  { "mob": "minecraft:hoglin", "result": "deny" },
+  { "mob": "minecraft:zoglin", "result": "deny" },
+  { "mob": "minecraft:silverfish", "result": "deny" },
+  { "mob": "minecraft:endermite", "result": "deny" },
+  { "mob": "minecraft:magma_cube", "result": "deny" },
+  { "mob": "minecraft:guardian", "result": "deny" },
+  { "mob": "minecraft:elder_guardian", "result": "deny" },
+  { "mob": "minecraft:shulker", "result": "deny" },
+  { "mob": "minecraft:vex", "result": "deny" },
+  { "mob": "minecraft:wither", "result": "deny" },
+  { "mob": "minecraft:warden", "result": "deny" },
+  { "mob": "minecraft:zombie_villager", "result": "deny" }
+]

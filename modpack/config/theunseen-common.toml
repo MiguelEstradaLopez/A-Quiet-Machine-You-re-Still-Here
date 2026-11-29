@@ -1,0 +1,31 @@
+
+#The Unseen is deliberately quiet. Lower cooldowns make it predictable, not scarier.
+[pacing]
+	enabled = true
+	#Full Minecraft days before threatening events begin. Harmless foreshadowing can still occur during the grace period.
+	#Range: 0 ~ 30
+	threatGraceDays = 1
+	#Hard floor between manifestations per player.
+	#Range: 20 ~ 1800
+	minimumEventSeconds = 90
+	#Range: 20 ~ 200
+	maximumTension = 100
+
+[fairness]
+	#A failed late-stage encounter deals 2 hearts at most. Disable for atmosphere-only play.
+	allowDamage = true
+	#Allow the apparition to search for glass and watch from the far side.
+	windowWatching = true
+	#When noticed at very close range, allow the watcher to break only its chosen window pane and deal capped nonlethal damage.
+	windowRetaliation = true
+	#Allow non-destructive knocking at nearby wooden doors.
+	doorKnocking = true
+	#Maximum lifetime of a visible watcher. Looking directly at it makes it retreat sooner.
+	#Range: 6 ~ 60
+	watcherLifetimeSeconds = 18
+
+#Emergency compatibility settings. LEGACY_TELEPORT restores the complete 1.6.1 chase behavior.
+[fallback]
+	#Allowed Values: SMOOTH, LEGACY_TELEPORT
+	chaseMovement = "SMOOTH"
+

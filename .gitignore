@@ -1,14 +1,44 @@
-# Ignorar librerías descargadas y carpetas pesadas
-/mods/
-/saves/
-/logs/
-/crash-reports/
-/resourcepacks/
-/shaderpacks/
-/.fabric/
-/.mixin.out/
+# Gradle and Java outputs
+.gradle/
+**/build/
+*.class
 
-# Ignorar archivos del sistema operativo y de Java
-.DS_Store
-Thumbs.db
-*.jar
+# Minecraft runtime state
+mods/
+saves/
+logs/
+crash-reports/
+cache/
+local/
+modernfix/
+.mixin.out/
+downloads/
+xaero/
+shaderpacks/
+resourcepacks/
+blueprints/
+schematics/
+_backups_aqm/
+
+# User and launcher state
+.curseclient
+options.txt
+usercache.json
+usernamecache.json
+user-prefs.json
+supportercache.json
+rhino.local.properties
+*.log
+*.log.gz
+hs_err_pid*.log
+*.tmp
+*.zip
+
+# Experimental profiles and generated audit products
+profile-*/
+audit/
+STORAGE_MIGRATION_MANIFEST.csv
+STORAGE_MIGRATION_PATHS.csv
+user_variables.db
+.stage1b3_*.py
+PUBLISH_FILELIST.txt

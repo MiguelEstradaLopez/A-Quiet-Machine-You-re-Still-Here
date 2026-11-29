@@ -1,0 +1,13 @@
+{
+  "name": "Día 2 — Lo Que Se Aprende Rápido",
+  "icon": "minecraft:iron_pickaxe",
+  "category": "aquietmachine:dias",
+  "sortnum": 1,
+  "advancement": null,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Salí a buscar comida con la luz todavía de mi lado, y volví antes de que se apagara. Eso no fue prudencia — fue suerte, la primera y probablemente la última vez que la tuve gratis.$(br2)$(br2)Esa noche no salí. Me quedé adentro, con las manos ocupadas en lo poco que tenía, escuchando todo lo que pasaba afuera sin verlo. Aprendí que la noche no es para caminar. Es para trabajar con lo que ya cargas encima."
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+﻿archivo,estado,cambio,mod_id,version,dependencias_obligatorias,evidencia
+advanceddarkness_2.2.jar,activo,histórico,examplemod,1.1,"examplemod:forge [47,) | examplemod:minecraft [1.20.1,1.21)",META-INF/mods.toml
+AI-Improvements-1.20-0.5.2.jar,activo,histórico,aiimprovements,${file.jarVersion},"aiimprovements:forge [46,) | aiimprovements:minecraft [1.20,1.21)",META-INF/mods.toml
+alexsmobs-1.22.9.jar,activo,histórico,alexsmobs,1.22.9,"alexsmobs:citadel [2.6.0,) | alexsmobs:forge [47.1.0,)",META-INF/mods.toml
+alexsmobsdelight-1.1.0.jar,activo,histórico,alexsmobsdelight,1.1.0,"alexsmobsdelight:forge [47,) | alexsmobsdelight:minecraft [1.20.1,1.21) | alexsmobsdelight:alexsmobs [0,) | alexsmobsdelight:farmersdelight [0,) | alexsmobsdelight:citadel [0,)",META-INF/mods.toml
+alltheleaks-1.1.6-1.20.1-forge.jar,activo,nuevo,alltheleaks,1.1.6+1.20.1-forge,"alltheleaks:forge [47.2.0,) | alltheleaks:minecraft [1.20.1,1.20.2)",META-INF/mods.toml
+almanac-forge-1.20.1-1.26.11.1.jar,activo,histórico,almanac,1.26.11.1,"almanac:forge [47,) | almanac:dungeonconfig [1.26.11.1,) | almanac:minecraft [1.20.1,1.20.2)",META-INF/mods.toml
+AmbientEnvironment-forge-1.20.1-11.0.0.1.jar,activo,histórico,ambientenvironment,${file.jarVersion},,META-INF/mods.toml
+AmbientSounds_FORGE_v6.3.11_mc1.20.1.jar,activo,histórico,ambientsounds,6.3.11,"ambientsounds:forge [46,) | ambientsounds:minecraft [1.20,1.21) | ambientsounds:creativecore [2.12.36,)",META-INF/mods.toml
+amendments-1.20-2.2.6.jar,activo,histórico,amendments,1.20-2.2.6,"amendments:forge [47.1.0,) | amendments:minecraft [1.20,1.21) | amendments:moonlight 1.20-2.16.0",META-INF/mods.toml
+ancient_remnants-1.0.2.2.jar,activo,histórico,ancient_remnants,1.0.2.2,"ancient_remnants:forge [47,) | ancient_remnants:minecraft [1.20.1,1.21)",META-INF/mods.toml
+AntiqueAtlas-RLCRAFT.jar,activo,histórico,antiqueatlas,8.0.1,"antiqueatlas:forge [47,) | antiqueatlas:minecraft [1.20,1.21) | antiqueatlas:unionlib [12.0.18,12.1.0)",META-INF/mods.toml
+Apotheosis-1.20.1-7.4.8.jar,activo,histórico,apotheosis,7.4.8,"apotheosis:minecraft [1.20.1,) | apotheosis:placebo [8.6.2,) | apotheosis:attributeslib [1.3.5,)",META-INF/mods.toml
+Apothic Supplementaries - Enchanting - 0.1.2a.jar,activo,histórico,apothic_sups_enchanting,0.1.2,"apothic_sups_enchanting:minecraft [1.20.1] | apothic_sups_enchanting:apotheosis [7.3.5,] | apothic_sups_enchanting:supplementaries [1.20-2.8.11,]",META-INF/mods.toml
+ApothicAttributes-1.20.1-1.3.7.jar,activo,histórico,attributeslib,1.3.7,"attributeslib:minecraft [1.20.1,) | attributeslib:placebo [8.6.0,)",META-INF/mods.toml
+appleskin-forge-mc1.20.1-2.5.1.jar,activo,histórico,appleskin,${file.jarVersion},"appleskin:forge [47.0.12,)",META-INF/mods.toml
+architectury-9.2.14-forge.jar,activo,histórico,architectury,9.2.14,"architectury:minecraft [1.20,) | architectury:forge [46,)",META-INF/mods.toml
+AttributeFix-Forge-1.20.1-21.0.5.jar,activo,histórico,attributefix,21.0.5,,META-INF/mods.toml
+BadOptimizations-3.0.1-1.20.1.jar,activo,nuevo,badoptimizations,3.0.1,badoptimizations:minecraft [1.20.1],META-INF/mods.toml
+baguettelib-1.20.1-Forge-2.0.7.jar,activo,histórico,baguettelib,2.0.7,"baguettelib:forge [47,) | baguettelib:minecraft [1.20.1,)",META-INF/mods.toml
+balm-forge-1.20.1-7.3.44.jar,activo,histórico,balm,7.3.44,"balm:forge [46.0.0,) | balm:minecraft [1.20,1.21)",META-INF/mods.toml
+bbetter_seasons-1.2.0-1.20.1.jar,activo,histórico,bbetter_seasons,1.2.0-1.20.1,"bbetter_seasons:forge [47,) | bbetter_seasons:minecraft [1.20.1,1.21)",META-INF/mods.toml
+bellsandwhistles-0.4.5-1.20.x-Create6.0+.jar,activo,histórico,bellsandwhistles,0.4.3-1.20.x,"bellsandwhistles:forge [47.1,) | bellsandwhistles:minecraft [1.20,1.22) | bellsandwhistles:create [6.0.2,6.1.0)",META-INF/mods.toml
+betterbiomereblend-1.5.3.jar,activo,nuevo,betterbiomereblend,1.5.3,"betterbiomereblend:minecraft [1.20,1.20.1,1.20.2,1.20.3,1.20.4,1.20.5,1.20.6] | betterbiomereblend:forge [41,)",META-INF/mods.toml
+bettercombat-forge-1.9.0+1.20.1.jar,activo,histórico,bettercombat,1.9.0+1.20.1,"bettercombat:forge [47.1,) | bettercombat:minecraft [1.20,) | bettercombat:playeranimator [1,) | bettercombat:cloth_config [11.0.0,)",META-INF/mods.toml
+BetterCompatibilityChecker-forge-4.0.8+mc1.20.1.jar,activo,histórico,bcc,4.0.8,,META-INF/mods.toml
+betterdays-1.20.1-3.3.4.5-FORGE.jar,activo,histórico,betterdays,3.3.4.5,"betterdays:forge [46,) | betterdays:minecraft [1.20,1.20.2)",META-INF/mods.toml
+betterfpsdist-1.20.1-6.0.jar,activo,histórico,betterfpsdist,${file.jarVersion},"betterfpsdist:forge [26,) | betterfpsdist:minecraft [1.20,1.30) | betterfpsdist:cupboard [1.20.1-1.5,)",META-INF/mods.toml
+blueprint-1.20.1-7.1.5.jar,activo,histórico,blueprint,7.1.5,"blueprint:minecraft [1.20.1,1.20.2) | blueprint:forge [47.1.3,)",META-INF/mods.toml
+Bookshelf-Forge-1.20.1-20.2.15.jar,activo,histórico,bookshelf,20.2.15,"bookshelf:forge [47,)",META-INF/mods.toml
+BorderlessWindow-1.20-1.6.0.jar,activo,histórico,borderlesswindow,1.20-1.6.0,,META-INF/mods.toml
+carryon-forge-1.20.1-2.1.2.7.jar,activo,histórico,carryon,${file.jarVersion},"carryon:forge [46,47.1.3],[47.1.43,) | carryon:minecraft [1.20,1.21)",META-INF/mods.toml
+caverns_and_chasms-1.20.1-2.1.3.jar,activo,histórico,caverns_and_chasms,${file.jarVersion},"caverns_and_chasms:minecraft [1.20.1,1.20.2) | caverns_and_chasms:forge [47.1.3,) | caverns_and_chasms:blueprint [7.1.0,)",META-INF/mods.toml
+cc_compat-1.3.0.jar,activo,histórico,cc_compat,1.3.0,"cc_compat:forge [47,) | cc_compat:minecraft [1.20.1,1.21) | cc_compat:caverns_and_chasms [2.1.0,2.2)",META-INF/mods.toml
+centralvintage-1.2.1.jar,activo,histórico,centralvintage,1.2.1,"centralvintage:minecraft [1.20.1,1.21) | centralvintage:forge [47.4.10,) | centralvintage:create [6.0.8,) | centralvintage:farmersdelight [1.2.11,) | centralvintage:create_central_kitchen [1.4.3b,) | centralvintage:vintagedelight [0.1.6,)",META-INF/mods.toml
+cfwinfo-1.9.0+mc1.20.1.jar,activo,histórico,cfwinfo,1.9.0,"cfwinfo:forge [47,) | cfwinfo:minecraft [1.20.1] | cfwinfo:create [0,)",META-INF/mods.toml
+Chunky-1.3.8.jar,activo,histórico,chunky,1.3.0,"chunky:forge [46,) | chunky:minecraft [1.20,1.21)",META-INF/mods.toml
+citadel-2.6.3-1.20.1.jar,activo,histórico,citadel,2.6.3,"citadel:forge [47.0.34,)",META-INF/mods.toml
+click-2.2.0.jar,activo,histórico,click,2.2.0,"click:forge [40.1.0,) | click:minecraft [1.20.1,1.21)",META-INF/mods.toml
+cloth-config-11.1.136-forge.jar,activo,histórico,cloth_config,11.1.136,"cloth_config:forge [45,)",META-INF/mods.toml
+ColdSweat-2.4.5.jar,activo,histórico,cold_sweat,${file.jarVersion},"cold_sweat:forge [47,) | cold_sweat:minecraft [1.20.1, 1.21)",META-INF/mods.toml
+connectivity-1.20.1-7.7.jar,activo,histórico,connectivity,${file.jarVersion},"connectivity:forge [33.0.22,) | connectivity:minecraft [1.19,) | connectivity:cupboard [1.20.1-1.5,)",META-INF/mods.toml
+Connector-1.0.0-beta.49+1.20.1.jar,activo,histórico,pendiente,pendiente,pendiente,META-INF/mods.toml
+continuity-3.0.0+1.20.1.forge.jar,activo,histórico,continuity,3.0.0+1.20.1.forge,continuity:minecraft [1.20.1] | continuity:connectormod  | continuity:fabric_api ,META-INF/mods.toml
+Controlling-forge-1.20.1-12.0.2.jar,activo,nuevo,controlling,${file.jarVersion},"controlling:forge [41,) | controlling:minecraft [1.20.1,) | controlling:searchables [1.0,)",META-INF/mods.toml
+CopperDrops-1.1.jar,activo,nuevo,copperdrops,${file.jarVersion},"copperdrops:forge [41,)",META-INF/mods.toml
+copycats-3.0.10+mc.1.20.1-forge.jar,activo,histórico,copycats,3.0.10+mc.1.20.1-forge,"copycats:forge [47,) | copycats:minecraft [1.20.1,1.21) | copycats:create [6.0.7,)",META-INF/mods.toml
+coroutil-forge-1.20.1-1.3.7.jar,activo,nuevo,coroutil,1.20.1-1.3.7,"coroutil:forge [47,) | coroutil:minecraft [1.20.1,1.21)",META-INF/mods.toml
+corpse-forge-1.20.1-1.0.23.jar,activo,histórico,corpse,1.20.1-1.0.23,"corpse:forge [47.0.0,) | corpse:minecraft [1.20.1]",META-INF/mods.toml
+corpsecurioscompat-1.20.1-Forge-4.2.1.jar,activo,histórico,corpsecurioscompat,4.2.1,"corpsecurioscompat:forge [4,) | corpsecurioscompat:minecraft [1.20.1,1.21) | corpsecurioscompat:corpse [1.0.2,) | corpsecurioscompat:curios [1.20.1,) | corpsecurioscompat:baguettelib [1.0.0,)",META-INF/mods.toml
+crafting_conveniences-0.1.2-forge-1.20.1.jar,activo,histórico,crafting_conveniences,0.1.2,crafting_conveniences:minecraft [1.20.1],META-INF/mods.toml
+CrashAssistant-forge-1.19-1.20.1-1.11.12.jar,activo,histórico,crash_assistant,1.11.12,"crash_assistant:forge [41,) | crash_assistant:minecraft [1.19, 1.20.1]",META-INF/mods.toml
+cratedelight-26.07.01-1.20-forge.jar,activo,histórico,cratedelight,26.07.01-1.20-forge,"cratedelight:forge [46,) | cratedelight:minecraft [1.20,1.20.3)",META-INF/mods.toml
+cratedelightcroptopia-24.12.27-1.20-forge.jar,activo,histórico,cratedelightcroptopia,24.12.27-1.20-forge,"cratedelightcroptopia:forge [46,) | cratedelightcroptopia:minecraft [1.20,) | cratedelightcroptopia:cratedelight [1.20,) | cratedelightcroptopia:croptopia [1.20,)",META-INF/mods.toml
+Create Encased-1.20.1-1.8-ht2.jar,activo,histórico,createcasing,1.8-ht2,"createcasing:forge [47,) | createcasing:create [6.0.8,)",META-INF/mods.toml
+create-1.20.1-6.0.8.jar,activo,histórico,create,6.0.8,"create:forge [47.1.3,) | create:minecraft [1.20.1] | create:flywheel [1.0.0,2.0) | create:ponder [0.8,)",META-INF/mods.toml
+create-new-age-1.2.0+forge-mc1.20.1.jar,activo,histórico,create_new_age,1.2.0+mc1.20.1,"create_new_age:forge [47,) | create_new_age:minecraft [1.20.1] | create_new_age:esl [1.1.3] | create_new_age:create [6.0.8,6.1.0)",META-INF/mods.toml
+Create-Structures-Arise-1.20.1-Forge-176.49.49.jar,activo,histórico,create_structures_arise,176.49.49,"create_structures_arise:forge [47.4.0,) | create_structures_arise:minecraft [1.20.1] | create_structures_arise:create [6.0.8,6.1.0)",META-INF/mods.toml
+createaddition-1.20.1-1.3.3.jar,activo,histórico,createaddition,${file.jarVersion},"createaddition:forge [40,) | createaddition:create [6.0.3,) | createaddition:minecraft [1.20.1,1.21)",META-INF/mods.toml
+createbetterfps-1.20.1-1.1.3.jar,activo,histórico,createbetterfps,1.1.3,"createbetterfps:forge [47,) | createbetterfps:minecraft [1.20.1,1.21) | createbetterfps:oculus [1.8.0,) | createbetterfps:embeddium [0.3.31-beta.53,)",META-INF/mods.toml
+createbigcannons-5.11.4-mc.1.20.1-forge.jar,activo,histórico,createbigcannons,5.11.4,"createbigcannons:forge [47,) | createbigcannons:minecraft [1.20.1] | createbigcannons:create [6.0.7,6.1.0) | createbigcannons:ritchiesprojectilelib [2.1.1,)",META-INF/mods.toml
+createdeco-2.0.3-1.20.1-forge.jar,activo,histórico,createdeco,2.0.3-1.20.1-forge,"createdeco:forge [47,) | createdeco:minecraft 1.20.1 | createdeco:create 6.0.2",META-INF/mods.toml
+createdieselgenerators-1.20.1-1.3.12.jar,activo,histórico,createdieselgenerators,1.20.1-1.3.12,"createdieselgenerators:forge [40.2.4,) | createdieselgenerators:minecraft [1.20.1,) | createdieselgenerators:create [6.0.7,6.1.0)",META-INF/mods.toml
+createliquidfuel-2.2.0-1.20.1.jar,activo,histórico,createliquidfuel,2.2.0-1.20.1,"createliquidfuel:forge [47.1,) | createliquidfuel:minecraft [1.20,1.21) | createliquidfuel:create [0.5.0.e,)",META-INF/mods.toml
+createpickywheels-forge-1.20.1-6.0.8-6.jar,activo,histórico,createpickywheels,1.20.1-6.0.8-6,"createpickywheels:forge [47.1.3,) | createpickywheels:create [6.0.0,) | createpickywheels:minecraft [1.20.1]",META-INF/mods.toml
+createtransmission-1.2.2+forge-create6-1.20.1.jar,activo,histórico,createtransmission,1.2.2+forge-create6-1.20.1,"createtransmission:forge [47,) | createtransmission:minecraft 1.20.1 | createtransmission:create 6.0.4",META-INF/mods.toml
+create_automated_blase_cakes-1.8.0-forge-1.20.1.jar,activo,histórico,create_automated_blase_cakes,1.8.0,create_automated_blase_cakes:minecraft [1.20.1],META-INF/mods.toml
+create_bronze-1.0.0-forge-1.20.1.jar,activo,nuevo,create_bronze,1.0.0,create_bronze:minecraft [1.20.1],META-INF/mods.toml
+create_central_kitchen-1.20.1-for-create-6.0.8-1.5.1.jar,activo,histórico,create_central_kitchen,${file.jarVersion},"create_central_kitchen:forge [47.4.10,48) | create_central_kitchen:minecraft [1.20.1,1.20.2) | create_central_kitchen:create [6.0.8,6.1.0)",META-INF/mods.toml
+create_cold_sweat-1.1.2.jar,activo,histórico,create_cold_sweat,1.1.2,"create_cold_sweat:forge [47,) | create_cold_sweat:minecraft [1.20.1,1.21) | create_cold_sweat:create [0.5.1,) | create_cold_sweat:cold_sweat [2.3,)",META-INF/mods.toml
+create_connected-1.2.4-mc1.20.1-all.jar,activo,histórico,create_connected,1.2.4-mc1.20.1,"create_connected:forge [47,) | create_connected:minecraft [1.20.1,1.21) | create_connected:create [6.0.8,)",META-INF/mods.toml
+Create_Copper_Splashing_v2.jar,activo,nuevo,create_copper_splashing,1,,META-INF/mods.toml
+create_easy_structures-0.2-forge-1.20.1.jar,activo,histórico,create_easy_structures,0.2,create_easy_structures:minecraft [1.20.1],META-INF/mods.toml
+create_enchantment_industry-1.4.1-for-create-6.0.8.jar,activo,histórico,create_enchantment_industry,${file.jarVersion},"create_enchantment_industry:forge [47,) | create_enchantment_industry:minecraft [1.20.1,1.21) | create_enchantment_industry:create [6.0.8,6.0.9)",META-INF/mods.toml
+create_heat_js-1.20.1-0.0.6.jar,activo,histórico,create_heat_js,1.20.1-0.0.6,"create_heat_js:forge [47,) | create_heat_js:minecraft [1.20.1,1.21)",META-INF/mods.toml
+create_oxidized-0.1.2.jar,activo,histórico,create_oxidized,0.1.2,"create_oxidized:minecraft [1.20.1] | create_oxidized:forge [47,) | create_oxidized:create [6.0.0,)",META-INF/mods.toml
+create_rustic_structures-1.0.0-forge-1.20.1.jar,activo,histórico,create_rustic_structures,1.0.0,create_rustic_structures:minecraft [1.20.1],META-INF/mods.toml
+create_sophback_compat-1.0.jar,activo,histórico,pendiente,pendiente,pendiente,META-INF/mods.toml
+create_winery-2.0.3-forge-1.20.1.jar,activo,histórico,create_winery,2.0.3,create_winery:minecraft [1.20.1],META-INF/mods.toml
+CreativeCore_FORGE_v2.12.42_mc1.20.1.jar,activo,histórico,creativecore,2.12.42,"creativecore:forge [46,) | creativecore:minecraft [1.20,1.21)",META-INF/mods.toml
+cristellib-1.1.6-forge.jar,activo,histórico,cristellib,1.1.6,"cristellib:forge [47,) | cristellib:minecraft [1.20.1,1.20.2)",META-INF/mods.toml
+Croptopia-1.20.1-FORGE-4.0.1.jar,activo,histórico,croptopia,${file.jarVersion},"croptopia:forge [41.0.84,) | croptopia:minecraft [1.19,) | croptopia:epherolib *",META-INF/mods.toml
+CroptopiaAdditions-1.20.1-FORGE-2.4.jar,activo,histórico,croptopia_additions,2.4,croptopia_additions:minecraft [1.20.1],META-INF/mods.toml
+croptopiadelight-1.3.3.1-forge-1.16.5-1.20.1.jar,activo,histórico,croptopiadelight,1.3.3.1,"croptopiadelight:forge [36, 48) | croptopiadelight:minecraft [1.16.5,1.20.1] | croptopiadelight:croptopia [0,) | croptopiadelight:farmersdelight [0,)",META-INF/mods.toml
+croptopiagrass-1.0.0.jar,activo,histórico,croptopiagrass,1.0.0,"croptopiagrass:forge [47,) | croptopiagrass:minecraft [1.20.1,1.21) | croptopiagrass:croptopia [3.0.0,)",META-INF/mods.toml
+croptopia_serene_seasons-1.0.0-1.20.1-forge.jar,activo,histórico,croptopia_serene_seasons,1.0.0,"croptopia_serene_seasons:minecraft [1.20.1,1.20.2) | croptopia_serene_seasons:croptopia [2.2.0,) | croptopia_serene_seasons:sereneseasons [9.0.0,)",META-INF/mods.toml
+CullLessLeaves-Reforged-1.20.1-1.0.5.jar,activo,histórico,culllessleaves,${file.jarVersion},"culllessleaves:forge [47,) | culllessleaves:minecraft [1.20.1,1.21)",META-INF/mods.toml
+cupboard-1.20.1-4.2.jar,activo,histórico,cupboard,${file.jarVersion},"cupboard:forge [30,) | cupboard:minecraft [1.19,1.30)",META-INF/mods.toml
+curios-forge-5.14.1+1.20.1.jar,activo,histórico,curios,${file.jarVersion},"curios:forge [46,) | curios:minecraft [1.20,1.21)",META-INF/mods.toml
+dafishingmod-1.0.0.jar,activo,histórico,dafishingmod,1.0.0,"dafishingmod:forge [47,) | dafishingmod:minecraft [1.20.1,1.21)",META-INF/mods.toml
+dangerousstructures-1.1.0.jar,activo,histórico,dangerousstructures,1.0.0,"dangerousstructures:forge [47,) | dangerousstructures:minecraft [1.20.1,1.21)",META-INF/mods.toml
+delightfulcreators-1.1.9.jar,activo,histórico,delightfulcreators,1.1.9,"delightfulcreators:forge [47,) | delightfulcreators:minecraft [1.20.1,1.21) | delightfulcreators:create [6.0.0,) | delightfulcreators:farmersdelight [1.3.0,)",META-INF/mods.toml
+DistantHorizons-forge-2.4.4-b-dev-1.20.1.jar,activo,histórico,distanthorizons,2.4.4-b-dev,"distanthorizons:forge [0,) | distanthorizons:minecraft [1.20, 1.20.1,)",META-INF/mods.toml
+door_knocker-forge-1.20.1-1.3.jar,activo,histórico,door_knocker,1.3,"door_knocker:forge [47.2.0,48) | door_knocker:minecraft [1.20.1]",META-INF/mods.toml
+dreamshift-0.2.2-hotfix-forge.jar,activo,histórico,dreamshift,0.2.2-hotfix,"dreamshift:forge [47.2.1,48) | dreamshift:minecraft [1.20.1,1.21) | dreamshift:architectury [9.1.12,10) | dreamshift:cloth_config [11.1.0,12) | dreamshift:immersive_portals [5.2.0,5.3.0)",META-INF/mods.toml
+ds-more-dreams-1.1.0-forge.jar,activo,histórico,ds_experience_installer_forge,${file.jarVersion},"ds_experience_installer_forge:forge [47.2.1,48) | ds_experience_installer_forge:minecraft [1.20.1,1.21) | ds_experience_installer_forge:dreamshift [0.1.4.3.1,)",META-INF/mods.toml
+dsrebirth-1.20.1-1.4.4.jar,activo,histórico,dsrebirth,1.4.4,"dsrebirth:forge [47,) | dsrebirth:minecraft [1.20.1,1.21)",META-INF/mods.toml
+durabilitytooltip-1.2.0-forge-mc1.20.jar,activo,histórico,durabilitytooltip,1.2.0,"durabilitytooltip:forge [46,) | durabilitytooltip:minecraft [1.20,1.20.5) | durabilitytooltip:supermartijn642configlib [1.1.6,)",META-INF/mods.toml
+embeddium-0.3.31+mc1.20.1.jar,activo,histórico,embeddium | rubidium,0.3.31+mc1.20.1 | 0.7.1,,META-INF/mods.toml
+EnchantmentDescriptions-Forge-1.20.1-17.1.21.jar,activo,histórico,enchdesc,17.1.21,"enchdesc:forge [47,) | enchdesc:minecraft [1.20,) | enchdesc:bookshelf [20,)",META-INF/mods.toml
+entityculling-forge-1.12.2-mc1.20.1.jar,activo,histórico,entityculling,1.12.2,entityculling:minecraft 1.20.1,META-INF/mods.toml
+EpheroLib-1.20.1-FORGE-1.2.0.jar,activo,histórico,epherolib,0.1.2,"epherolib:forge [37,) | epherolib:minecraft [1.20,)",META-INF/mods.toml
+EuphoriaPatcher-1.11.2-r5.10-forge.jar,activo,histórico,euphoria_patcher,1.11.2-r5.10-forge,"euphoria_patcher:forge [10,) | euphoria_patcher:minecraft [1.13,)",META-INF/mods.toml
+Explorify-v1.6.6.mod.jar,activo,histórico,explorify,1.6.6,"explorify:minecraft [1.20,)",META-INF/mods.toml
+exposure-1.20.1-1.7.16-forge.jar,activo,histórico,exposure,1.7.16,"exposure:forge [47,) | exposure:minecraft [1.20.1,1.20.2)",META-INF/mods.toml
+eyejs-1.0.1.jar,activo,histórico,eyejs,${file.jarVersion},"eyejs:forge [47,) | eyejs:minecraft [1.20.1,) | eyejs:kubejs [2001.6.4-build.95,)",META-INF/mods.toml
+fabric-api-0.92.6+1.11.15+1.20.1.jar,activo,histórico,fabric_api,${file.jarVersion},"fabric_api:forge [47.1.3,) | fabric_api:minecraft [1.20.1,1.21)",META-INF/mods.toml
+FarmersDelight-1.20.1-1.3.4.jar,activo,histórico,farmersdelight,1.20.1-1.3.4,"farmersdelight:forge [47.1.0,) | farmersdelight:minecraft [1.20,1.20.1]",META-INF/mods.toml
+farmersrespite-1.20.1-2.1.2.jar,activo,histórico,farmersrespite,1.20.1-2.1,"farmersrespite:forge [47.1.0,) | farmersrespite:minecraft [1.20,1.21) | farmersrespite:farmersdelight [1.2.3,)",META-INF/mods.toml
+farmers_croptopia-1.20.1-3.2.1.jar,activo,histórico,farmers_croptopia,3.2.1,"farmers_croptopia:forge [47,) | farmers_croptopia:minecraft [1.20.1] | farmers_croptopia:croptopia [3.0,) | farmers_croptopia:farmersdelight [1.2,)",META-INF/mods.toml
+fastasyncworldsave-1.20.1-2.6.jar,activo,histórico,fastasyncworldsave,${file.jarVersion},"fastasyncworldsave:forge [30,) | fastasyncworldsave:minecraft [1.20,1.30) | fastasyncworldsave:cupboard [1.20.1-1.4,)",META-INF/mods.toml
+fastpaintings-1.20-1.2.7.jar,activo,nuevo,fastpaintings,1.20-1.2.7,"fastpaintings:forge [41,) | fastpaintings:minecraft [1.20,) | fastpaintings:moonlight [1.20-2.5.16,)",META-INF/mods.toml
+FastSuite-1.20.1-5.1.2.jar,activo,histórico,fastsuite,5.1.2,"fastsuite:minecraft [1.20.1,) | fastsuite:placebo [8.2.0,)",META-INF/mods.toml
+ferritecore-6.0.1-forge.jar,activo,histórico,ferritecore,${file.jarVersion},"ferritecore:forge [46.0.1,) | ferritecore:minecraft [1.20,1.21)",META-INF/mods.toml
+firstaid-1.20.1-1.2.2.jar,activo,histórico,firstaid,1.20.1-1.2.2,firstaid:minecraft 1.20.1,META-INF/mods.toml
+Forge-ColorfulSeasons-1.1.0.jar,activo,histórico,colorful_seasons,1.1.0,"colorful_seasons:forge [47,) | colorful_seasons:minecraft [1.20.1,1.21) | colorful_seasons:sereneseasons [0,)",META-INF/mods.toml
+Forge-Version-sereneseasonsplus-1.20.1-5.2.4.1.jar,activo,histórico,sereneseasonsplus,5.2.4.1,sereneseasonsplus:betterdays * | sereneseasonsplus:sereneseasons *,META-INF/mods.toml
+forgottenfrequency-forge-1.0.2-mc1.20.1.jar,activo,nuevo,forgottenfrequency,1.0.2-mc1.20.1,"forgottenfrequency:forge [47,) | forgottenfrequency:minecraft [1.20.1]",META-INF/mods.toml
+framework-forge-1.20.1-0.8.0.jar,activo,histórico,framework,0.8.0,"framework:forge [47.1.47,) | framework:minecraft [1.20.1,)",META-INF/mods.toml
+fzzy_config-0.7.7+1.20.1+forge.jar,activo,histórico,fzzy_config,0.7.7+1.20.1+forge,"fzzy_config:forge [47,) | fzzy_config:minecraft [1.20.1] | fzzy_config:kotlinforforge [4.11.0,4.99.0]",META-INF/mods.toml
+gaboulibs-forge-1.9.jar,activo,histórico,gaboulibs,1.9,"gaboulibs:forge [47,) | gaboulibs:minecraft [1.20.1,) | gaboulibs:architectury [9.2.14,)",META-INF/mods.toml
+gbf-1.0.1.jar,activo,histórico,gbf,1.0.1,"gbf:forge [47,) | gbf:minecraft [1.20.1,1.21)",META-INF/mods.toml
+geckolib-forge-1.20.1-4.8.6.jar,activo,histórico,geckolib,4.8.6,"geckolib:forge [47.1,) | geckolib:minecraft [1.20.1,)",META-INF/mods.toml
+GlitchCore-forge-1.20.1-0.0.1.1.jar,activo,histórico,glitchcore,0.0.1.1,"glitchcore:forge [47.3.0,)",META-INF/mods.toml
+gpumemleakfix-1.20.1-1.8.jar,activo,histórico,gpumemleakfix,${file.jarVersion},"gpumemleakfix:forge [30,) | gpumemleakfix:minecraft [1.18,1.30)",META-INF/mods.toml
+guideme-20.1.15.jar,activo,histórico,guideme,20.1.15,"guideme:forge [47.1.0,) | guideme:minecraft [1.20.1]",META-INF/mods.toml
+handcrafted-forge-1.20.1-3.0.6.jar,activo,histórico,handcrafted,3.0.6,"handcrafted:forge [47,) | handcrafted:minecraft [1.20,) | handcrafted:resourcefullib [2.1.1,)",META-INF/mods.toml
+hazardous-1.20-1.0.3.jar,activo,histórico,hazardous,${file.jarVersion},"hazardous:forge [47,) | hazardous:mcjtylib [1.20-8.0.7,)",META-INF/mods.toml
+Horror Day Light Cycle Ambience V1.0.0.jar,activo,nuevo,horror_day_light_cycle,1.0.0,horror_day_light_cycle:minecraft [1.20.1],META-INF/mods.toml
+hourglass-1.20-1.2.1.1.jar,activo,histórico,hourglass,1.2.1.1,"hourglass:forge [46,) | hourglass:minecraft [1.20,1.20.2)",META-INF/mods.toml
+ImmediatelyFast-Forge-1.5.5+1.20.4.jar,activo,histórico,immediatelyfast,1.5.5+1.20.4,"immediatelyfast:minecraft [1.20,1.20.4] | immediatelyfast:forge [46,)",META-INF/mods.toml
+immersive_nature-1.20.1-1.5.0-forge.jar,activo,histórico,immersive_nature,1.20.1-1.5.0,"immersive_nature:forge [40,) | immersive_nature:minecraft [1.20.1] | immersive_nature:moonlight [1.20-2.16.0,] | immersive_nature:kiwi [11, 12)",META-INF/mods.toml
+immersive_optimization-forge-1.20.1-0.3.0.jar,activo,nuevo,immersive_optimization,0.3.0,"immersive_optimization:forge [47,) | immersive_optimization:minecraft [1.20.1, 1.21)",META-INF/mods.toml
+immersive_pillagers-forge-0.1.6-1.20.1.jar,activo,nuevo,immersive_pillagers,0.1.6+1.20.1,"immersive_pillagers:minecraft [1.20.1,1.21) | immersive_pillagers:forge [47,)",META-INF/mods.toml
+imposter-2.5.0.jar,activo,nuevo,imposter,2.5.0,imposter:minecraft [1.20.1],META-INF/mods.toml
+incontrol-1.20-9.5.1.jar,activo,histórico,incontrol,${file.jarVersion},"incontrol:forge [43.1.30,)",META-INF/mods.toml
+interiors-1.20.1-forge-0.6.0.jar,activo,histórico,interiors,0.6.0,"interiors:create [6,)",META-INF/mods.toml
+inventoryessentials-forge-1.20.1-8.2.19.jar,activo,histórico,inventoryessentials,8.2.19,"inventoryessentials:forge [46.0.0,) | inventoryessentials:minecraft [1.20,1.21) | inventoryessentials:balm [7.3.33,)",META-INF/mods.toml
+InventoryProfilesNext-forge-1.20-1.10.20.jar,activo,histórico,inventoryprofilesnext,1.10.20,"inventoryprofilesnext:forge [46,) | inventoryprofilesnext:minecraft [1.20,1.20.2) | inventoryprofilesnext:libipn [4.0.2,5)",META-INF/mods.toml
+jamlib-forge-1.3.6+1.20.1-patch.1.jar,activo,histórico,jamlib,1.3.6+1.20.1-patch.1,"jamlib:forge [47.4.0,) | jamlib:minecraft [1.20.1,) | jamlib:architectury [9.2.14,)",META-INF/mods.toml
+jei-1.20.1-forge-15.56.0.205.jar,activo,histórico,jei,15.56.0.205,"jei:forge [47.0,) | jei:minecraft [1.20.1, 1.20.2)",META-INF/mods.toml
+Kiwi-1.20.1-Forge-11.10.3.jar,activo,histórico,kiwi,${file.jarVersion},,META-INF/mods.toml
+kotlinforforge-4.13.0-all.jar,activo,histórico,pendiente,pendiente,pendiente,META-INF/mods.toml
+kubejs-create-forge-2001.3.0-build.8.jar,activo,histórico,kubejs_create,2001.3.0-build.8,"kubejs_create:kubejs [2001.6.4-build.95,) | kubejs_create:create [6,)",META-INF/mods.toml
+kubejs-forge-2001.6.5-build.26.jar,activo,histórico,kubejs,2001.6.5-build.26,"kubejs:forge [47.1.0,) | kubejs:rhino [2001.2.2-build.1,) | kubejs:architectury [9.1.12,)",META-INF/mods.toml
+letmedespawn-forge-1.20.1-1.26.11.1.jar,activo,histórico,letmedespawn,1.26.11.1,"letmedespawn:forge [47,) | letmedespawn:almanac [1.26.11.1,) | letmedespawn:dungeonconfig [1.26.11.1,) | letmedespawn:minecraft [1.20.1,1.20.2)",META-INF/mods.toml
+libIPN-forge-1.20-4.0.2.jar,activo,histórico,libipn,4.0.2,"libipn:forge [46,) | libipn:minecraft [1.20,1.21)",META-INF/mods.toml
+lightercitadel-1.0.jar,activo,histórico,lightercitadel,1.0,"lightercitadel:forge [47,) | lightercitadel:minecraft [1.20.1,1.21) | lightercitadel:citadel [2.6.0,)",META-INF/mods.toml
+lithostitched-forge-1.20.1-1.4.12.jar,activo,histórico,lithostitched,1.4.12,"lithostitched:forge [46,) | lithostitched:minecraft [1.20,1.20.2)",META-INF/mods.toml
+LivingWind-Forge-1.20.1-v1.4.1.jar,activo,histórico,livingwind,1.4.1,"livingwind:forge [47.3.0,) | livingwind:minecraft [1.20.1]",META-INF/mods.toml
+lootintegrations-1.20.1-4.9.jar,activo,histórico,lootintegrations,${file.jarVersion},"lootintegrations:forge [30,) | lootintegrations:minecraft [1.20,1.30) | lootintegrations:cupboard [1.20.1-1.5,)",META-INF/mods.toml
+lootintegrations_ctov-1.6.jar,activo,histórico,lootintegrations_ctov,1,"lootintegrations_ctov:lootintegrations [0,)",META-INF/mods.toml
+lootintegrations_yungs-1.6.jar,activo,histórico,lootintegrations_yungs,1,"lootintegrations_yungs:lootintegrations [0,)",META-INF/mods.toml
+mcjtylib-1.20-8.0.12.jar,activo,histórico,mcjtylib,${file.jarVersion},"mcjtylib:forge [47,)",META-INF/mods.toml
+mcr-v2.1.jar,activo,histórico,mrc,1.0.0,mrc:minecraft [1.20.1],META-INF/mods.toml
+mobtimizations-forge-1.20.1-1.0.1.jar,activo,nuevo,mobtimizations,1.20.1-1.0.1,"mobtimizations:forge [47,) | mobtimizations:minecraft [1.20.1,1.21) | mobtimizations:coroutil [1.18.2-1.3.6,)",META-INF/mods.toml
+modernfix-forge-5.28.9-mc1.20.1.jar,activo,histórico,modernfix,5.28.9+mc1.20.1,"modernfix:forge [46.0.1,) | modernfix:minecraft [1.20, 1.21)",META-INF/mods.toml
+moonlight-1.20-2.16.39-forge.jar,activo,histórico,moonlight,1.20-2.16.39,"moonlight:forge [43.0.0,) | moonlight:minecraft [1.20,1.20.2)",META-INF/mods.toml
+moreoverlays-1.24.1-mc1.20.1-forge.jar,activo,histórico,moreoverlays,1.24.1,"moreoverlays:forge [46,)",META-INF/mods.toml
+MouseTweaks-forge-mc1.20.1-2.25.1.jar,activo,histórico,mousetweaks,${file.jarVersion},,META-INF/mods.toml
+nydelight-forge-1.20.1-2.0.1.jar,activo,histórico,newyearsdelight,2.0.1,"newyearsdelight:forge [47,) | newyearsdelight:minecraft [1.20,1.20.2) | newyearsdelight:farmersdelight [1.2.0,)",META-INF/mods.toml
+oculus-mc1.20.1-1.8.0.jar,activo,histórico,oculus,1.8.0,oculus:minecraft [1.20.1],META-INF/mods.toml
+particlerain-4.0.4-1.20.1-forge.jar,activo,histórico,particlerain,4.0.4,"particlerain:forge [43,50) | particlerain:minecraft [1.20,1.20.1]",META-INF/mods.toml
+particle_core-0.3.3+1.20.1+forge.jar,activo,histórico,particle_core,0.3.3+1.20.1+forge,"particle_core:forge [47,) | particle_core:minecraft [1.20.1] | particle_core:kotlinforforge [4.11.0,4.99.0] | particle_core:fzzy_config [0.7.5,)",META-INF/mods.toml
+Patchouli-1.20.1-85-FORGE.jar,activo,histórico,patchouli,${file.jarVersion},"patchouli:forge [47.1.3,) | patchouli:minecraft [1.20.1,1.21)",META-INF/mods.toml
+Placebo-1.20.1-8.6.3.jar,activo,histórico,placebo,8.6.3,"placebo:minecraft [1.20.1,)",META-INF/mods.toml
+Platform-forge-1.20.1-1.4.2.jar,activo,histórico,platform,1.4.2,"platform:forge [39,) | platform:minecraft [1.20,)",META-INF/mods.toml
+player-animation-lib-forge-1.0.2-rc1+1.20.jar,activo,histórico,playeranimator,1.0.2-rc1+1.20,"playeranimator:minecraft [1.20,)",META-INF/mods.toml
+PresenceFootsteps-1.20.1-1.9.1-beta.1.jar,activo,histórico,presencefootsteps,1.20.1-1.9.1-beta.1,"presencefootsteps:forge [47.2.19,) | presencefootsteps:minecraft [1.20.1]",META-INF/mods.toml
+rch-supplementaries-compat-forge-1.0.1+1.20.1.jar,activo,histórico,rch_supplementaries_compat,1.0.1+1.20.1,"rch_supplementaries_compat:forge [47,) | rch_supplementaries_compat:minecraft [1.20.1,) | rch_supplementaries_compat:rightclickharvest [4.6.1+1.20.1,) | rch_supplementaries_compat:supplementaries [1.20-2.8.15,)",META-INF/mods.toml
+realseasons-1.20.1-1.2.3.jar,activo,histórico,realseasons,1.20.1-1.2.3,"realseasons:forge [47,) | realseasons:minecraft [1.20.1,1.21) | realseasons:sereneseasons [9.0.0.43,)",META-INF/mods.toml
+redirected-forge-1.0.0-1.20.1.jar,activo,histórico,redirected,1.0.0,redirected:minecraft [1.20.1] | redirected:txnilib *,META-INF/mods.toml
+reggadium-forge-1.20.1-1.3-beta.jar,activo,histórico,reggadium,1.3-beta,"reggadium:forge [47,) | reggadium:minecraft [1.20.1,1.21)",META-INF/mods.toml
+resourcefullib-forge-1.20.1-2.1.29.jar,activo,histórico,resourcefullib,2.1.29,"resourcefullib:forge [46,) | resourcefullib:minecraft [1.20,)",META-INF/mods.toml
+rhino-forge-2001.2.3-build.10.jar,activo,histórico,rhino,2001.2.3-build.10,,META-INF/mods.toml
+rightclickharvest-forge-4.7.2-1.20.1.jar,activo,histórico,rightclickharvest,4.7.2+1.20.1,"rightclickharvest:forge [47.4.0,) | rightclickharvest:minecraft [1.20.1,) | rightclickharvest:architectury [9.2.14,) | rightclickharvest:jamlib [1.3.2+1.20.1,)",META-INF/mods.toml
+ritchiesprojectilelib-2.1.1-mc.1.20.1-forge.jar,activo,histórico,ritchiesprojectilelib,2.1.1,"ritchiesprojectilelib:forge [47,) | ritchiesprojectilelib:minecraft 1.20.1",META-INF/mods.toml
+scguns_cnc-1.6.1.jar,activo,histórico,scguns_cnc,1.6.1,"scguns_cnc:forge [47,) | scguns_cnc:minecraft [1.20.1,1.21) | scguns_cnc:scguns [0.5.3,0.6) | scguns_cnc:yungsapi [1.20-Forge,1.21) | scguns_cnc:caverns_and_chasms [2.1.0,2.2) | scguns_cnc:cc_compat [1.0,2.0)",META-INF/mods.toml
+scguns_sg-1.2.jar,activo,histórico,scguns_sg,1.2,"scguns_sg:forge [47,) | scguns_sg:minecraft [1.20.1,1.21)",META-INF/mods.toml
+ScorchedGuns-0.5.5-1.20.1.jar,activo,histórico,scguns,0.5.5,"scguns:forge [46, 48) | scguns:minecraft [1.20, 1.20.2) | scguns:framework [0.6.16,) | scguns:curios [5.9.1,)",META-INF/mods.toml
+Searchables-forge-1.20.1-1.0.3.jar,activo,histórico,searchables,${file.jarVersion},"searchables:forge [41,) | searchables:minecraft [1.20.1,)",META-INF/mods.toml
+SereneSeasons-forge-1.20.1-9.1.0.3.jar,activo,histórico,sereneseasons,9.1.0.3,"sereneseasons:forge [47.3.0,) | sereneseasons:glitchcore [0.0.1.1,)",META-INF/mods.toml
+SereneSeasonsExtended-1.20.1-1.0.1.jar,activo,histórico,sereneseasonsextended,1.0.0,,META-INF/mods.toml
+sliceanddice-forge-3.6.0.jar,activo,histórico,sliceanddice,3.6.0,"sliceanddice:forge [47,) | sliceanddice:minecraft [1.20.1,) | sliceanddice:create [6.0.7,) | sliceanddice:kotlinforforge [4.3.0,)",META-INF/mods.toml
+snowundertrees-1.20.1-1.4.12.jar,activo,histórico,snowundertrees,${file.jarVersion},"snowundertrees:forge [46,) | snowundertrees:minecraft [1.20,1.21)",META-INF/mods.toml
+sodiumdynamiclights-forge-1.0.10-1.20.1.jar,activo,histórico,sodiumdynamiclights,1.0.9,sodiumdynamiclights:minecraft [1.20.1],META-INF/mods.toml
+sodiumextras-forge-1.0.7-1.20.1.jar,activo,histórico,sodiumextras,1.0.6,sodiumextras:minecraft [1.20.1],META-INF/mods.toml
+sodiumoptionsapi-forge-1.0.10-1.20.1.jar,activo,histórico,sodiumoptionsapi,1.0.10,sodiumoptionsapi:minecraft [1.20.1],META-INF/mods.toml
+sophisticatedbackpacks-1.20.1-3.26.22.2264.jar,activo,histórico,sophisticatedbackpacks,3.26.22.2264,"sophisticatedbackpacks:forge [47.1,) | sophisticatedbackpacks:sophisticatedcore [1.5.39.+,)",META-INF/mods.toml
+sophisticatedcore-1.20.1-1.5.41.2500.jar,activo,histórico,sophisticatedcore,1.5.41.2500,"sophisticatedcore:forge [47.1,)",META-INF/mods.toml
+sound-physics-remastered-forge-1.20.1-1.5.1.jar,activo,histórico,sound_physics_remastered,1.20.1-1.5.1,"sound_physics_remastered:forge [47.0.0,) | sound_physics_remastered:minecraft [1.20.1]",META-INF/mods.toml
+soundofrain-0.6.0.jar,activo,histórico,soundofrain,0.6.0,"soundofrain:forge [46,) | soundofrain:minecraft [1.20,1.21)",META-INF/mods.toml
+spark-1.10.56-forge.jar,activo,histórico,spark,1.10.53,"spark:forge [34,)",META-INF/mods.toml
+sprfix-1.0.3.jar,activo,histórico,sprfix,1.0.3,"sprfix:forge [47,) | sprfix:minecraft [1.20.1,1.21)",META-INF/mods.toml
+ssdh_backport-0.1.0-ALPHA.jar,activo,histórico,ssdh_backport,0.1.0-ALPHA,"ssdh_backport:forge [47,) | ssdh_backport:minecraft [1.20.1,1.21)",META-INF/mods.toml
+ssp_abandoned_piece_of_art-2.0.0-forge-1.20.1.jar,activo,histórico,ssp_abandoned_piece_of_art,2.0.0,"ssp_abandoned_piece_of_art:forge [47,) | ssp_abandoned_piece_of_art:minecraft [1.20.1,1.21)",META-INF/mods.toml
+ssp_watchtowers-2.0.0-forge-1.20.1.jar,activo,histórico,ssp_watchtowers,2.0.0,"ssp_watchtowers:forge [47,) | ssp_watchtowers:minecraft [1.20.1,1.21)",META-INF/mods.toml
+Steam_Rails-1.7.3+forge-mc1.20.1.jar,activo,histórico,railways,1.7.3+forge-mc1.20.1,"railways:forge [47,) | railways:minecraft [1.20.1] | railways:create [6.0.7,)",META-INF/mods.toml
+structure_generation_improver-1.1.0-forge-1.20.1.jar,activo,histórico,structure_generation_improver,1.1.0,"structure_generation_improver:forge [47,) | structure_generation_improver:minecraft [1.20.1,1.21)",META-INF/mods.toml
+structurify-forge-2.0.43+mc1.20.1.jar,activo,histórico,structurify,2.0.43,"structurify:forge * | structurify:minecraft [1.20,) | structurify:yet_another_config_lib_v3 [3.6.6+1.20.1,)",META-INF/mods.toml
+supermartijn642configlib-1.1.8-forge-mc1.20.jar,activo,histórico,supermartijn642configlib,1.1.8,"supermartijn642configlib:forge [46,) | supermartijn642configlib:minecraft [1.20,1.21)",META-INF/mods.toml
+supplementaries-1.20-3.1.45-forge.jar,activo,histórico,supplementaries,1.20-3.1.45,"supplementaries:forge [47.1,) | supplementaries:minecraft [1.20.1,1.20.2) | supplementaries:moonlight [1.20-2.16.26,]",META-INF/mods.toml
+suppsquared-1.20-1.1.29.jar,activo,histórico,suppsquared,1.20-1.1.29,"suppsquared:forge [40,) | suppsquared:minecraft [1.20,1.21) | suppsquared:moonlight [1.20-2.5.0,] | suppsquared:supplementaries [1.20-2.5.2,]",META-INF/mods.toml
+tectonic-3.0.17-forge-1.20.1.jar,activo,histórico,tectonic,3.0.17,"tectonic:forge [47,) | tectonic:lithostitched [1.4.11,)",META-INF/mods.toml
+TerraBlender-forge-1.20.1-3.0.1.10.jar,activo,histórico,terrablender,${file.jarVersion},"terrablender:forge [47.1.0,)",META-INF/mods.toml
+tfmg-1.0.2f.jar,activo,histórico,tfmg,1.0.2f,"tfmg:forge [47,) | tfmg:create [6.0.6,6.1.0) | tfmg:minecraft [1.20.1,1.21)",META-INF/mods.toml
+Thalassophobia-forge-1.20.1-1.8.jar,activo,histórico,thalassophobia,1.0.0,thalassophobia:minecraft [1.20.1],META-INF/mods.toml
+theunseenentity-2.1.jar,activo,nuevo,theunseen,1.8.13,"theunseen:forge [47,) | theunseen:minecraft [1.20.1,1.21)",META-INF/mods.toml
+ThirstWasTaken-1.20.1-1.4.0.jar,activo,histórico,thirst,${file.jarVersion},"thirst:forge [47.3.0,) | thirst:minecraft [1.20,1.20.2)",META-INF/mods.toml
+toms_storage-1.20-1.7.1.jar,activo,histórico,toms_storage,${file.jarVersion},"toms_storage:forge [46.0.0,) | toms_storage:minecraft [1.20,)",META-INF/mods.toml
+Towns-and-Towers-1.12-Fabric+Forge.jar,activo,histórico,t_and_t,${file.jarVersion},"t_and_t:forge [43,) | t_and_t:minecraft [1.19.3,) | t_and_t:cristellib [1.0.0,)",META-INF/mods.toml
+TreeChop-1.20.1-forge-0.19.0-fixed.jar,activo,histórico,treechop,0.19.0,,META-INF/mods.toml
+TWT-Respite-Boiling-Water.jar,activo,histórico,twt_respite,0.0.1,"twt_respite:forge [47.3.0,) | twt_respite:minecraft [1.20,1.20.1] | twt_respite:farmersdelight [1.2.3,) | twt_respite:farmersrespite [1.20.1-2.1,)",META-INF/mods.toml
+txnilib-forge-1.0.24-1.20.1.jar,activo,histórico,txnilib,1.0.24,txnilib:minecraft [1.20.1],META-INF/mods.toml
+UnionLib-1.20.1-12.0.18-Forge-all.jar,activo,histórico,unionlib | unionlib_potionfluid,12.0.18 | 1.0.0,"unionlib:forge [46,) | unionlib:minecraft [1.20,1.20.2) | unionlib_potionfluid:forge [46,) | unionlib_potionfluid:minecraft [1.20,1.20.2)",META-INF/mods.toml
+VanillaBackport-forge-1.20.1-1.2.2.jar,activo,histórico,vanillabackport,1.2.2,"vanillabackport:forge [47,) | vanillabackport:minecraft [1.20.1,) | vanillabackport:platform [1.4,)",META-INF/mods.toml
+vintagedelight-0.1.6.jar,activo,histórico,vintagedelight,0.1.6,"vintagedelight:forge [47,) | vintagedelight:minecraft [1.20.1,1.21) | vintagedelight:farmersdelight [1.2.4,)",META-INF/mods.toml
+VIVI2-Sleep-Deprived-Forge-1.20.1-0.0.1.jar,activo,histórico,sleep_deprived,1.1.2-vivi2,sleep_deprived:minecraft [1.20.1],META-INF/mods.toml
+voicechat-forge-1.20.1-2.6.22.jar,activo,histórico,voicechat | voicechat_api,1.20.1-2.6.22 | 2.6.20,"voicechat:forge [47.0.1,) | voicechat:minecraft [1.20,1.20.1]",META-INF/mods.toml
+vsclaims-0.0.1.jar,activo,histórico,vsclaims,0.0.1,"vsclaims:forge [47,) | vsclaims:minecraft [1.20.1]",META-INF/mods.toml
+WhisperingSpirits-forge-1.20.1-v1.4.0.jar,activo,histórico,whispering_spirits,1.4.0,whispering_spirits:minecraft [1.20.1],META-INF/mods.toml
+wollcrafters_horror_structures-1.7.7-forge-1.20.1.jar,activo,histórico,wollcrafters_horror_structures,1.7.7,wollcrafters_horror_structures:minecraft [1.20.1],META-INF/mods.toml
+yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar,activo,histórico,yet_another_config_lib_v3,3.6.6+1.20.1-forge,,META-INF/mods.toml
+YungsApi-1.20-Forge-4.0.6.jar,activo,histórico,yungsapi,1.20-Forge-4.0.6,"yungsapi:minecraft [1.20,1.21) | yungsapi:forge [46.0.2,)",META-INF/mods.toml
+YungsBetterCaves-1.20.1-Forge-2.0.7.jar,activo,histórico,bettercaves,1.20.1-Forge-2.0.7,"bettercaves:minecraft [1.20.1,1.21) | bettercaves:forge [47.1.3,) | bettercaves:yungsapi [1.20-Forge-4.0.6,)",META-INF/mods.toml
+YungsBetterDesertTemples-1.20-Forge-3.0.3.jar,activo,histórico,betterdeserttemples,1.20-Forge-3.0.3,"betterdeserttemples:minecraft [1.20,1.21) | betterdeserttemples:forge [46.0.2,) | betterdeserttemples:yungsapi [1.20-Forge-4.0.1,)",META-INF/mods.toml
+YungsBetterDungeons-1.20-Forge-4.0.4.jar,activo,histórico,betterdungeons,1.20-Forge-4.0.4,"betterdungeons:minecraft [1.20,1.21) | betterdungeons:forge [46.0.2,) | betterdungeons:yungsapi [1.20-Forge-4.0.1,)",META-INF/mods.toml
+YungsBetterEndIsland-1.20-Forge-2.0.6.jar,activo,histórico,betterendisland,1.20-Forge-2.0.6,"betterendisland:minecraft [1.20,1.21) | betterendisland:forge [46.0.2,) | betterendisland:yungsapi [1.20-Forge-4.0.1,)",META-INF/mods.toml
+YungsBetterJungleTemples-1.20-Forge-2.0.5.jar,activo,histórico,betterjungletemples,1.20-Forge-2.0.5,"betterjungletemples:minecraft [1.20,1.21) | betterjungletemples:forge [46.0.2,) | betterjungletemples:yungsapi [1.20-Forge-4.0.1,)",META-INF/mods.toml
+YungsBetterMineshafts-1.20-Forge-4.0.4.jar,activo,histórico,bettermineshafts,1.20-Forge-4.0.4,"bettermineshafts:minecraft [1.20,1.21) | bettermineshafts:forge [46.0.2,) | bettermineshafts:yungsapi [1.20-Forge-4.0.1,)",META-INF/mods.toml
+YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar,activo,histórico,betterfortresses,1.20-Forge-2.0.6,"betterfortresses:minecraft [1.20,1.21) | betterfortresses:forge [46.0.2,) | betterfortresses:yungsapi [1.20-Forge-4.0.1,)",META-INF/mods.toml
+YungsBetterOceanMonuments-1.20-Forge-3.0.4.jar,activo,histórico,betteroceanmonuments,1.20-Forge-3.0.4,"betteroceanmonuments:minecraft [1.20,1.21) | betteroceanmonuments:forge [46.0.2,) | betteroceanmonuments:yungsapi [1.20-Forge-4.0.1,)",META-INF/mods.toml
+YungsBetterStrongholds-1.20-Forge-4.0.3.jar,activo,histórico,betterstrongholds,1.20-Forge-4.0.3,"betterstrongholds:minecraft [1.20,1.21) | betterstrongholds:forge [46.0.2,) | betterstrongholds:yungsapi [1.20-Forge-4.0.1,)",META-INF/mods.toml
+YungsBetterWitchHuts-1.20-Forge-3.0.3.jar,activo,histórico,betterwitchhuts,1.20-Forge-3.0.3,"betterwitchhuts:minecraft [1.20,1.21) | betterwitchhuts:forge [46.0.2,) | betterwitchhuts:yungsapi [1.20-Forge-4.0.1,)",META-INF/mods.toml
+YungsBridges-1.20-Forge-4.0.3.jar,activo,histórico,yungsbridges,1.20-Forge-4.0.3,"yungsbridges:minecraft [1.20,1.21) | yungsbridges:forge [46.0.2,) | yungsbridges:yungsapi [1.20-Forge-4.0.1,)",META-INF/mods.toml
+YungsCaveBiomes-1.20.1-Forge-2.0.5.jar,activo,histórico,yungscavebiomes,1.20.1-Forge-2.0.5,"yungscavebiomes:minecraft [1.20.1,1.21) | yungscavebiomes:forge [47.1.3,) | yungscavebiomes:yungsapi [1.20-Forge-4.0.6,) | yungscavebiomes:terrablender [3.0.1.7,) | yungscavebiomes:geckolib [4.4.9,)",META-INF/mods.toml
+YungsExtras-1.20-Forge-4.0.3.jar,activo,histórico,yungsextras,1.20-Forge-4.0.3,"yungsextras:minecraft [1.20,1.21) | yungsextras:forge [46.0.2,) | yungsextras:yungsapi [1.20-Forge-4.0.1,)",META-INF/mods.toml
+zombie_variants-forge-1.0.3-1.20.1.jar,activo,nuevo,zombie_variants,1.0.3,"zombie_variants:forge [47,) | zombie_variants:minecraft [1.20.1,) | zombie_variants:architectury [9.2.14,)",META-INF/mods.toml
+[1.20.1] SecurityCraft v1.10.2.1.jar,activo,histórico,securitycraft,${file.jarVersion},"securitycraft:forge [47.3.30,) | securitycraft:minecraft [1.20,1.21)",META-INF/mods.toml
+[forge]ctov-3.4.14.jar,activo,histórico,ctov,3.4.14,"ctov:lithostitched [1.4,) | ctov:forge [47,) | ctov:minecraft [1.20,1.21)",META-INF/mods.toml
+serenebetterwinter-1.4.0+forge-1.20.1.jar,ausente de activos,retirado o desactivado,,,,comparación nombres
+serenebetterwinter-1.4.0+forge-1.20.1.jar.disabled,desactivado,archivo físico,,,,nombre de archivo
+Better Copper,no encontrado en mods activo o desactivado por nombre,comprobación solicitada,pendiente,pendiente,pendiente,nombres físicos; identificación por alias pendiente
+Create: Copper & Zinc,no encontrado en mods activo o desactivado por nombre,comprobación solicitada,pendiente,pendiente,pendiente,nombres físicos; identificación por alias pendiente
+Create: Generic Bronze,no encontrado en mods activo o desactivado por nombre,comprobación solicitada,pendiente,pendiente,pendiente,nombres físicos; identificación por alias pendiente
+Zombie Extinction,no encontrado en mods activo o desactivado por nombre,comprobación solicitada,pendiente,pendiente,pendiente,nombres físicos; identificación por alias pendiente
+GPUTape,no encontrado en mods activo o desactivado por nombre,comprobación solicitada,pendiente,pendiente,pendiente,nombres físicos; identificación por alias pendiente

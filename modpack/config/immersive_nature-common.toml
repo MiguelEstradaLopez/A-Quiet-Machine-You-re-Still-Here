@@ -1,0 +1,522 @@
+
+[general]
+	block_growths = false
+	#put here the name of a block growth json you want to disable i.e: [weeds, weeds_spread].Note that this is not the preferred way to do this as block growths are all data driven so it would be best to disable or tweak them by creating a datapack that overrides themCheck the mod data folder for the required names. Requires resource reload (/data reload)
+	block_growth_blacklist = ["coral_brain_growth", "coral_bubble_growth", "coral_fire_growth", "coral_horn_growth", "coral_tube_growth", "crimson_nylium_vegetation", "earthen_clay_sugarcane", "fire_burns_grass_block", "frost_fern", "frost_fern_snow", "frost_glass", "frost_glass_pane", "frost_glass_pane_snow", "frost_glass_snow", "frost_grass", "frost_grass_snow", "frost_growth", "frost_spreading", "grass_block_badlands", "grass_block_bamboo_jungle", "grass_block_base", "grass_block_birch_forest", "grass_block_cherry_grove", "grass_block_dark_forest", "grass_block_flower_forest", "grass_block_forest", "grass_block_jungle", "grass_block_lush_caves", "grass_block_old_growth_spruce", "grass_block_plains", "grass_block_sparse_jungle", "grass_block_sunflower_plains", "grass_block_swamp", "grass_block_taiga", "grass_block_wooded_badlands", "ice_icicle_and_melt", "icicle_from_snow", "leaf_piles_from_leaves", "lightning_crying_obsidian", "lightning_lava", "lightning_magma_block", "lightning_vitrified_sand", "magma_block_from_lava", "mycelium", "podzol", "rooted_dirt", "rooted_grass", "rooted_grass_block_birch_forest", "rooted_grass_block_cherry_grove", "rooted_grass_block_forest", "rooted_grass_block_jungle", "rooted_grass_block_mangrove_swamp", "rooted_grass_block_taiga", "rooted_grass_block_wooded_badlands", "roots", "sand_layer_seeping", "sandstone_erosion", "sandstone_erosion_red", "sapling", "sapling_nether", "soot_campfire", "soot_fire", "soot_fire_above", "soot_furnace", "tall_fern", "tall_grass", "tall_seagrass", "thin_ice_from_ice", "thin_ice_from_ice_snow", "thin_ice_from_thin_ice", "thin_ice_from_thin_ice_snow", "thin_ice_to_ice", "warped_nylium", "wart_vines_twisting", "wart_vines_weeping", "weather_sandstorm", "weather_snowstorm", "weeds", "weeds_spread"]
+	#Speeds up grass, ferns, flowers and other plants growing on grass blocks (1 = original Immersive Weathering speed). Plants grow next to other grass plants
+	#Range: 0.0 ~ 100.0
+	plant_growth_multiplier = 1.0
+	#Chance per random tick that a grass plant sprouts on a grass block with no plants within 2 blocks (the grass_block_seeding growth). 0 = off. Needs /reload or a restart to apply
+	#Range: 0.0 ~ 1.0
+	grass_seeding_chance = 2.0E-5
+	#Blocks turn sandy this many times faster during a sandstorm (a thunderstorm in a desert or a Weather2 sandstorm), and snowy during a blizzard (a thunderstorm while it snows or a Weather2 snowstorm). 1 = no change
+	#Range: 1.0 ~ 100.0
+	storm_sandy_snowy_multiplier = 3.0
+	#How many water levels wet earthen clay leaves behind when broken (0 = none, 8 = a full water block). Uses Flowing Fluids levels
+	#Range: 0 ~ 8
+	wet_earthen_clay_water_levels = 4
+	creative_tab = false
+	#Drop stuff when in creative
+	drop_in_creative = false
+	#Save generated resources to disk in a 'debug' folder in your game directory. Mainly for debug purposes but can be used to generate assets in all wood types for your mods :0
+	debug_save_dynamic_pack = false
+
+[mossy_blocks]
+	#Range: 0.0 ~ 1.0
+	interest_for_face = 0.3
+	#Range: 0.0 ~ 1.0
+	patchiness = 0.5
+	#Range: 0.0 ~ 1.0
+	immune_chance = 0.4
+	needs_air = true
+	enabled = true
+	#Moss spreads this many times faster while it rains on the block or right next to it (1 = no change)
+	#Range: 1.0 ~ 100.0
+	rain_multiplier = 3.0
+
+[cracked_blocks]
+	cracking_drops_brick = false
+	#Range: 0.0 ~ 1.0
+	interest_for_face = 0.6
+	#Range: 0.0 ~ 1.0
+	patchiness = 0.4
+	#Range: 0.0 ~ 1.0
+	immune_chance = 0.4
+	needs_air = false
+	enabled = false
+
+[icicle]
+	react_to_vibrations = false
+	#Range: 1 ~ 100
+	spawn_rarity = 12
+	disable_icicles = true
+
+[charring]
+	#Range: 0.0 ~ 1.0
+	fire_chars_wood = 0.0
+	#Chance for a pile of ash to be left when fire burns a block that has no charred variant
+	#Range: 0.0 ~ 1.0
+	ash_spawn = 0.0
+	#Chance per random tick that a lit furnace, smoker or blast furnace leaves soot in the smoke above its opening. 0 = off
+	#Range: 0.0 ~ 1.0
+	furnace_soot = 0.0
+	#Campfires and furnaces leave soot on walls and ceilings inside a circle of this radius around the smoke
+	#Range: 0 ~ 8
+	soot_radius = 2
+	#...and up to this many blocks above the campfire or the furnace opening (the smoke stops at the first ceiling). Signal campfires reach up to 23 blocks
+	#Range: 1 ~ 32
+	soot_height = 10
+	#How much soot campfires, furnaces and fire leave: 1 = the base amount, 4 = four times as much. (Soot on the walls next to fire is the data-driven growth soot_fire.json; its chance already includes the default 4)
+	#Range: 0.0 ~ 64.0
+	soot_multiplier = 4.0
+
+	#Dynamic Trees branches. Branch radius 1-8 is a branch inside one block (thickness = radius x 2 pixels, 8 = full block, oak tops out at 8); radius 9-24 is a thick trunk wider than one block (up to 3x3, e.g. dark oak)
+	[charring.dynamic_trees]
+		#Burning branches can turn into charred branches of the same thickness
+		branch_charring = false
+		#Branches with a radius up to this value are thin
+		#Range: 1 ~ 24
+		thin_max_radius = 3
+		#Branches with a radius above thin_max_radius and up to this value are medium; anything thicker is thick
+		#Range: 1 ~ 24
+		medium_max_radius = 8
+		#Chance that a burning thin branch turns charred instead of burning away
+		#Range: 0.0 ~ 1.0
+		thin_char_chance = 1.0
+		#Chance that a burning medium branch turns charred instead of burning away
+		#Range: 0.0 ~ 1.0
+		medium_char_chance = 1.0
+		#Chance that a burning thick branch turns charred instead of burning away
+		#Range: 0.0 ~ 1.0
+		thick_char_chance = 1.0
+		#Chance that a branch that just charred keeps smoldering (glows and gives off embers, like a smoldering charred log). Rain and water put it out, fire next to it or a flint and steel light it again
+		#Range: 0.0 ~ 1.0
+		smoldering_chance = 0.5
+
+[item_interaction]
+	pickaxe_cracking = false
+	pickaxe_cracking_shift = false
+	azalea_shearing = true
+	moss_shearing = true
+	moss_burning = true
+	sponge_rusting = false
+	sponge_rust_drying = false
+	axe_stripping = true
+	axe_rusting = false
+
+[food]
+	icicle_food = true
+
+[misc]
+	grass_over_mycelium = false
+	generic_bark = ""
+	leggings_prevents_thorn_damage = true
+
+[leaf_piles]
+	leaf_piles_slow = true
+	#Range: 0.0 ~ 1.0
+	spawn_entity_from_decay = 0.0
+	#Range: 1 ~ 256
+	reach = 12
+	#Range: 1 ~ 8
+	max_pile_height = 3
+	#leaves that wont spawn leaf piles
+	leaf_piles_blacklist = []
+
+[thin_ice]
+	natural_melting = false
+
+[lightning_growths]
+	vitrified_lightning = false
+	#chance that a lightning strike on sand creates fulgurite
+	#Range: 0.0 ~ 1.0
+	fulgurite_chance = 0.4
+
+[rusting]
+	rusting = false
+	#Range: 1 ~ 8
+	rusting_influence_radius = 4
+	#Range: 0.0 ~ 1.0
+	rusting_rate = 0.06
+	rust_streaking = true
+
+[water_erosion]
+	#Flowing water slowly erodes dirt, sand, gravel and similar blocks, carving streams and waterfalls
+	enabled = false
+	#Allow water to erode and decay farmland
+	erode_farmland = false
+	#Cobblestone and stone bricks next to flowing water slowly turn mossy
+	moss_near_water = true
+	#Still water can break through weak walls next to it
+	source_break = false
+
+[rain_water]
+	#While it rains, water slowly gathers on the ground around players (best with Flowing Fluids)
+	enabled = false
+	#Every tick, each player has a 1 in this number chance to make a spot of rain water nearby
+	#Range: 1 ~ 100000
+	chance = 200
+	#How far from the player (in blocks) rain water can appear
+	#Range: 1 ~ 128
+	radius = 20
+	#How many water levels each raindrop spot adds (1-8, Flowing Fluids levels): 8 = a full water block, 1 = a thin puddle. The water then flows by Flowing Fluids physics
+	#Range: 1 ~ 8
+	amount = 4
+	#Rain also adds water to full water blocks (lakes, rivers, oceans), so long rain makes them rise and flood their shores. If false, rain only fills puddles up to a full block
+	floods = false
+	#Also gather rain water in dimensions other than the Overworld
+	other_dimensions = false
+	#Allow players to switch rain water off for themselves with /disable_enable_rain_water
+	can_disable = true
+
+[water_soaking]
+	#Water standing on soil slowly soaks into it and changes the block below
+	enabled = false
+	#Soaking uses up one water level (only with Flowing Fluids, so puddles slowly dry into the ground)
+	consume_water = true
+	#Grass that dies under a full block of water picks its result from the rules below too (by their chances) instead of always dirt
+	drowned_grass_uses_rules = true
+	#What soaks into what, as "from,to,chance". Chance is per random tick of the water above (0.05 = 5%). One block can have several results, e.g. grass -> dirt, coarse dirt or mud, each with its own chance. From can be a block id or a #block_tag
+	rules = ["minecraft:grass_block,minecraft:dirt,0.06", "minecraft:grass_block,minecraft:coarse_dirt,0.04", "minecraft:grass_block,minecraft:mud,0.02", "minecraft:dirt,minecraft:mud,0.05", "minecraft:coarse_dirt,minecraft:mud,0.02"]
+
+[desire_paths]
+	#Walking over grass and podzol slowly wears it down into dirt and then coarse dirt, grassy silt and grassy sandy dirt into silt and sandy dirt, loam into dirt and then coarse dirt, and presses sand down, forming trails where people and mobs walk often
+	enabled = false
+	#Wear speed of the extra entries in transformations below. Every block remembers how much it was walked on: each tick someone walks on it adds 1 (sprinting more, sneaking less), and at this amount it wears down one step. About 5 ticks = one walk across a block, so 100 = about 20 walks
+	#Range: 1 ~ 100000
+	wear_to_change = 100
+	#How much walking turns a grass block into dirt (about 5 = one walk across a block). 0 = off
+	#Range: 0 ~ 100000
+	grass_block_wear_to_change = 100
+	#How much walking turns podzol into dirt. 0 = off
+	#Range: 0 ~ 100000
+	podzol_wear_to_change = 100
+	#How much walking turns dirt into coarse dirt. 0 = off
+	#Range: 0 ~ 100000
+	dirt_wear_to_change = 100
+	#How much walking turns grassy silt into silt (grass can grow back on it later). 0 = off
+	#Range: 0 ~ 100000
+	grassy_silt_wear_to_change = 100
+	#How much walking turns grassy sandy dirt into sandy dirt (grass can grow back on it later). 0 = off
+	#Range: 0 ~ 100000
+	grassy_sandy_dirt_wear_to_change = 100
+	#How much walking turns loam into dirt (which then wears into coarse dirt). 0 = off
+	#Range: 0 ~ 100000
+	loam_wear_to_change = 100
+	#Mobs wear down paths too (except the ones in the entity tag immersive_nature:no_desire_paths, sheep by default). If false, only players and mobs in immersive_nature:makes_desire_paths do
+	mobs_make_paths = true
+	#Minutes after which a block forgets that it was walked on, if nobody walks on it again
+	#Range: 1 ~ 100000
+	forget_after_minutes = 20
+	#Sprinting wears paths faster, sneaking-speed movement slower (walking adds 1 per tick)
+	speed_based = true
+	#Each level of Feather Falling on your boots lowers the wear by this part (0.25 = Feather Falling IV stops it)
+	#Range: 0.0 ~ 1.0
+	feather_falling_reduction = 0.25
+	#Crouching does not wear down the ground
+	crouch_prevents = true
+	#Grass and ferns on top get trampled when the block below wears down
+	break_tall_grass = true
+	#Extra blocks that wear into other blocks, as "from,to" (they use wear_to_change). From can be a block id or a #block_tag. Grass, podzol, dirt, grassy silt, grassy sandy dirt and sand have their own options above and below, entries for them here are ignored
+	transformations = []
+	#Walking over sand piles (sand and red sand layers) presses them down: the pile loses one layer at a time
+	sand_layers = true
+	#Walking over full sand and red sand blocks presses them into a pile of 7 layers, which then keeps losing layers (needs sand_layers). A pile of 8 layers is always a full sand block again
+	sand_blocks = true
+	#How much walking takes one layer off sand and sand piles (about 5 = one walk across a block, so 500 = about 100 walks). 0 = off
+	#Range: 0 ~ 100000
+	sand_wear_to_change = 500
+	#Sand piles are never walked down below this many layers. 0 = the last layer can be walked away completely
+	#Range: 0 ~ 7
+	sand_min_layers = 0
+
+[weather2]
+	#Weather2 storms (rain, lightning, high wind and hail) count as rain where they rain: rain water, rain refill, moss and other rain effects work under them
+	storms_are_rain = true
+	#Weather2 sandstorms pile up Immersive Nature sand piles (8 layers = a sand block) instead of Weather2's own sand layer
+	sandstorms_make_sand_piles = false
+
+	#How much rain water each kind of Weather2 storm makes, compared with normal rain (rain_water.chance): 1 = the same as normal rain, 2 = twice as much, 0.5 = half, 0 = no rain water under this storm. Works with storms_are_rain = true
+	[weather2.rain_water]
+		#Rain storm (/weather2 summon storm_rain)
+		#Range: 0.0 ~ 20.0
+		storm_rain = 1.0
+		#Thunderstorm (/weather2 summon storm_lightning)
+		#Range: 0.0 ~ 20.0
+		storm_lightning = 1.0
+		#High wind storm (/weather2 summon storm_highwind)
+		#Range: 0.0 ~ 20.0
+		storm_highwind = 1.0
+		#Hail storm (/weather2 summon storm_hail)
+		#Range: 0.0 ~ 20.0
+		storm_hail = 1.0
+		#Tornadoes and hurricanes, and storms that are forming into one (/weather2 summon tornado_f0 ... tornado_f5)
+		#Range: 0.0 ~ 20.0
+		tornado = 1.0
+
+#Overgrowth: slow changes of the world around you. Each number is how often that change is tried; 0 turns it off
+[overgrowth]
+	#How often the changes below are tried in general. 0 turns all of them off
+	#Range: 0 ~ 1000
+	global_speed = 80
+	#Torches burn out (off by default, Hardcore Torches does this better)
+	#Range: 0 ~ 1000
+	torches_burn_out = 0
+	#Sand, gravel and dirt at the water's edge slowly wash away
+	#Range: 0 ~ 1000
+	coast_decline = 0
+	#Stone and bricks slowly crack and crumble into cobblestone
+	#Range: 0 ~ 1000
+	lava_degradation = 0
+	#Farmland slowly degrades
+	#Range: 0 ~ 1000
+	farmland_degradation = 0
+	#Seagrass and corals grow under water
+	#Range: 0 ~ 1000
+	underwater_plants = 0
+	#Small pools of lava cool into cobblestone
+	#Range: 0 ~ 1000
+	lava_drying = 0
+	#Mud away from water dries into dirt when it doesn't rain
+	#Range: 0 ~ 1000
+	mud_drying = 0
+	#Rain turns dirt and grass under the open sky into mud
+	#Range: 0 ~ 1000
+	mud_in_rain = 0
+	#Campfires go out over time unless they stand on a hay bale
+	#Range: 0 ~ 1000
+	campfires_go_out = 0
+	#An anvil presses the sand under it into sandstone
+	#Range: 0 ~ 1000
+	anvil_sand_to_sandstone = 0
+	#Cobwebs appear around planks and stone bricks
+	#Range: 0 ~ 1000
+	spider_webs = 0
+	#Dirt paths turn back into dirt
+	#Range: 0 ~ 1000
+	path_decay = 0
+	#Farm animals (cows, sheep, chickens, pigs) appear on grass over time
+	#Range: 0 ~ 1000
+	entity_spawning = 0
+	#Nylium spreads over netherrack
+	#Range: 0 ~ 1000
+	nylium_spread = 0
+	#Neutral animals can spawn in caves
+	cave_animals = false
+
+#Snow: snow layers that cover plants, slabs, stairs, fences and leaves, fall like sand and pile up during snowfall
+[snow]
+	#Snow falls down like sand
+	gravity = false
+	#Falling snow turns into ice when it lands on water
+	making_ice = false
+	#Snow can be replaced by any block, no matter how many layers it has
+	always_replaceable = true
+	#The collision box of snow is halved
+	thinner_bounding_box = true
+	#Snow never melts
+	never_melt = false
+	#Snow falling from the sky only stays where the block light is at most this
+	#Range: 0 ~ 15
+	spawn_max_light_level = 9
+	#Snow melts where the block light is above this
+	#Range: 0 ~ 15
+	persist_max_light_level = 11
+	#Snow reduces fall damage
+	reduce_fall_damage = true
+	#Grass blocks don't turn into dirt under more than one snow layer
+	sustain_grass = true
+	#Crouch and right-click snow to take a snowball
+	sneak_snowball = true
+	#Snow placed on a top slab becomes the detailed snow block
+	fancy_snow_on_upper_slab = true
+	#Mobs can spawn on snow with at most this many layers
+	#Range: 1 ~ 8
+	mob_spawning_max_layers = 8
+
+	[snow.snow_cover]
+		#Snow can be placed on some blocks (plants, fences, stairs...) to make them snow-covered
+		place_on_blocks = false
+		#Snowfall and world generation also cover such blocks, not only players
+		place_naturally = false
+		#Snow made by world generation covers blocks the same way
+		replace_worldgen_feature = false
+		#Turn snow-covered blocks back to normal over time (use before removing the mod)
+		retain_original_blocks = false
+
+	[snow.accumulation]
+		#Snow piles up during normal snowfall
+		during_snowfall = false
+		#Snow piles up during thunderstorms
+		during_snowstorm = false
+		#The most layers snow piles up to. 9 = no limit
+		#Range: 0 ~ 9
+		max_layers = 8
+		#Snow and ice melt in warm biomes
+		melt_in_warm_biomes = false
+		#Snow thicker than one layer slowly melts down
+		natural_melting = false
+		#With a seasons mod, snow piles up only in winter
+		winter_only = false
+		#How slowly rain and snow tick. 16 = default, higher = slower
+		#Range: 1 ~ 1000
+		weather_tick_slowness = 16
+
+	[snow.debug]
+		#Adds the /debugmobspawning command
+		mob_spawning_command = false
+		#Hides harmless log messages from snow-covered blocks during world generation
+		prevent_worldgen_log_spam = true
+		#Don't snow-cover mushrooms during world generation
+		skip_mushrooms_in_worldgen = true
+
+#Fluids: realistic, mostly finite water and lava that flow level by level. Most of these can also be changed in game with /flowing_fluids
+[fluids]
+
+	[fluids.general]
+		#Turns the finite fluids on or off
+		enabled = false
+		#Fluids flow towards nearby edges and holes
+		flow_to_edges = true
+		#How far water looks for an edge to flow to
+		#Range: 1 ~ 8
+		water_flow_distance = 4
+		#How far lava looks for an edge to flow to
+		#Range: 1 ~ 8
+		lava_flow_distance = 2
+		#How far lava looks for an edge in the Nether
+		#Range: 1 ~ 8
+		lava_nether_flow_distance = 4
+		#Ticks between water flow steps
+		#Range: 1 ~ 255
+		water_tick_delay = 2
+		#Ticks between lava flow steps
+		#Range: 1 ~ 255
+		lava_tick_delay = 15
+		#Ticks between lava flow steps in the Nether
+		#Range: 1 ~ 255
+		lava_nether_tick_delay = 5
+		#Random extra ticks added to the flow delay, so fluids don't all move at once
+		#Range: 0 ~ 255
+		tick_delay_spread = 0
+		#How far random ticks look to level out uneven water surfaces
+		#Range: 0 ~ 64
+		random_tick_leveling_distance = 32
+		#Fluids only flow within this many blocks of a player (0 = everywhere)
+		#Range: 0 ~ 512
+		player_block_distance_for_flowing = 0
+		#How water flows in and out of waterlogged blocks
+		#Allowed Values: ONLY_IN, ONLY_OUT, IN_FROM_TOP_ELSE_OUT, OUT_DOWN_ELSE_IN, IGNORE
+		water_log_flow_mode = "IN_FROM_TOP_ELSE_OUT"
+		#Fluids that keep their normal behaviour, e.g. ["minecraft:lava"]
+		fluid_blacklist = []
+
+	[fluids.refill_and_evaporation]
+		#Chance for rain to refill water open to the sky
+		#Range: 0.0 ~ 1000.0
+		rain_refill_chance = 0.30000001192092896
+		#Rain can also raise water that is already one level from full
+		rain_fills_water_higher = false
+		#Chance for water in oceans, rivers and swamps to refill itself
+		#Range: 0.0 ~ 1000.0
+		ocean_river_swamp_refill_chance = 1.0
+		#Oceans, rivers and swamps only refill at sea level
+		fast_biome_refill_at_sea_level_only = false
+		#Chance that taking water in an ocean, river or swamp doesn't use it up
+		#Range: 0.0 ~ 1000.0
+		infinite_biome_non_consume_chance = 0.009999999776482582
+		#Chance that taking water in those biomes lowers the surface instead
+		#Range: 0.0 ~ 1000.0
+		infinite_biome_drain_surface_chance = 0.5
+		#Chance for a single water level to evaporate
+		#Range: 0.0 ~ 1000.0
+		evaporation_chance = 1.0
+		#Chance for water to evaporate in the Nether
+		#Range: 0.0 ~ 1000.0
+		evaporation_nether_chance = 1.0
+		#Chance for farmland to drink a nearby water level
+		#Range: 0.0 ~ 1000.0
+		farmland_drain_water_chance = 0.009999999776482582
+		#Chance that concrete powder uses up the water that hardens it
+		#Range: 0.0 ~ 1000.0
+		concrete_drains_water_chance = 0.5
+		#Chance that breeding animals drink a nearby water level
+		#Range: 0.0 ~ 1000.0
+		animal_breeding_drinks_water_chance = 0.10000000149011612
+		#Water needs at least this many levels to freeze
+		#Range: 1 ~ 8
+		min_water_level_for_ice = 4
+		#Lava needs at least this many levels to make obsidian
+		#Range: 1 ~ 8
+		min_lava_level_for_obsidian = 6
+		#Sea level used for refilling (-2147483648 = the world's own)
+		#Range: > -2147483648
+		default_sea_level_override = -2147483648
+		#Sea level per dimension, as "dimension_id=level" (ids as used by /flowing_fluids)
+		dimension_sea_level_overrides = []
+
+	[fluids.interactions]
+		#Blocks placed into fluids push the fluid aside
+		enable_displacement = true
+		#How deep displaced fluid can be pushed
+		#Range: 0.0 ~ 1000.0
+		displacement_depth_multiplier = 1.0
+		#When displacing fluid plays a sound
+		#Allowed Values: NONE, PISTON_ONLY, BLOCKS_ONLY, BOTH
+		displacement_sounds = "BOTH"
+		#Pistons push fluids
+		enable_piston_pushing = true
+		#A simple piston setup can pump water
+		easy_piston_pump = true
+		#Flowing water pushes boats
+		flow_affects_boats = false
+		#Flowing water pushes mobs
+		flow_affects_entities = true
+		#Flowing water pushes players
+		flow_affects_players = false
+		#Flowing water pushes items
+		flow_affects_items = true
+		#World generation closes off fluids so new chunks don't flood
+		enclose_fluids_on_worldgen = true
+		#Create mod: what a water wheel needs to turn
+		#Allowed Values: ALWAYS, REQUIRE_FLOW, REQUIRE_FLOW_OR_RIVER, REQUIRE_FLUID, REQUIRE_FULL_FLUID, RIVER_ONLY, REQUIRE_FLOW_OR_RIVER_OPPOSITE, REQUIRE_FLUID_OPPOSITE, REQUIRE_FULL_FLUID_OPPOSITE, ALWAYS_OPPOSITE, RIVER_ONLY_OPPOSITE
+		create_water_wheel_mode = "REQUIRE_FLOW_OR_RIVER"
+		#Create mod: open pipes are an infinite water source
+		create_infinite_pipes = false
+		#Create mod: ticks a water wheel keeps turning after the flow stops
+		#Range: 1 ~ 100000
+		create_water_wheel_flow_max_tick_interval = 80
+
+	[fluids.visuals_and_sound]
+		#Settled water uses the still water texture
+		hide_flowing_texture = true
+		#How high a full fluid block is drawn
+		#Allowed Values: REGULAR, REGULAR_LOWER_BOUND, BLOCK, BLOCK_LOWER_BOUND, SLAB, CARPET
+		full_liquid_height = "REGULAR"
+		#Chance for flowing water to make a sound
+		#Range: 0.0 ~ 1000.0
+		flow_sound_chance = 0.15000000596046448
+
+	[fluids.performance]
+		#Lowers fluid quality automatically when the server is slow
+		#Allowed Values: OFF, HIGH_QUALITY_DEFAULT, MEDIUM_QUALITY, LOW_QUALITY
+		auto_performance_mode = "HIGH_QUALITY_DEFAULT"
+		#Seconds between automatic performance checks
+		#Range: 1 ~ 3600
+		auto_performance_update_rate_seconds = 10
+		#Target tick time, as a part of the 50 ms a tick may take
+		#Range: 0.0 ~ 1000.0
+		auto_performance_mspt_target_multiplier = 0.8999999761581421
+		#Tell operators when automatic performance changes something
+		auto_performance_show_messages = true
+
+	[fluids.debug]
+		#Log fluid random ticks
+		print_random_ticks = false
+		#Colour water by its level
+		debug_water_level_colours = false
+		#Log what world generation does to fluids
+		announce_worldgen_actions = false
+		#Hide the fluids message shown when joining a world
+		hide_start_message = false
+

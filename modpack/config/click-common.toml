@@ -1,0 +1,122 @@
+
+#Click Mod Configuration
+[general]
+
+	#How Paimon and his followers hit and show up.
+	[general.stats]
+		#Paimon and his followers can hurt you when
+		#they reach you.
+		entityCausesDamage = true
+		#How hard they hit (1-20, 2 = one heart).
+		#Range: 1.0 ~ 20.0
+		attackDamage = 10.0
+		#How fast his followers walk (0.1-1, 1 = as
+		#fast as Paimon).
+		#Range: 0.1 ~ 1.0
+		followerSpeed = 0.6
+		#They flicker in and out of sight.
+		flicker = true
+
+	#When the clicks play and the demon shows up.
+	[general.spawn]
+		#Chance of a click on each roll (0.01-1, 1 =
+		#every roll).
+		#Mostly at night or underground.
+		#Range: 0.01 ~ 1.0
+		spawnChance = 0.015
+		#How often to roll for a click (1-12000 ticks,
+		#20 = 1 second).
+		#Very low values with a high Spawn Chance can
+		#lag the game.
+		#Range: 1 ~ 12000
+		spawnTickInterval = 200
+		#How long they stick around (20-800 ticks,
+		#higher = longer).
+		#Range: 20 ~ 800
+		entityLifetimeTicks = 400
+		#Clicks you hear before they show up (1-20,
+		#higher = longer wait).
+		#Used when Random Clicks is off.
+		#Range: 1 ~ 20
+		clicksBeforeSpawn = 3
+		#Picks a random number of clicks between Min
+		#and Max each time.
+		randomClicks = true
+		#Fewest clicks before they show up (1-20,
+		#higher = longer wait).
+		#Needs Random Clicks on.
+		#Range: 1 ~ 20
+		clicksMin = 2
+		#Most clicks before they show up (1-20, higher
+		#= longer wait).
+		#Needs Random Clicks on.
+		#Range: 1 ~ 20
+		clicksMax = 6
+
+	#A lone follower that wanders in on its own.
+	[general.stray]
+		#A lone follower sometimes turns up near you,
+		#day or night.
+		enabled = true
+		#Chance of a stray on each roll (0-1, 1 =
+		#every roll).
+		#Only one near you at a time.
+		#Range: 0.0 ~ 1.0
+		chance = 0.01
+		#How often to roll for a stray (20-24000
+		#ticks, 20 = 1 second).
+		#Range: 20 ~ 24000
+		checkInterval = 600
+
+	#A follower that waits for you somewhere up
+	#high, in the dark.
+	[general.perch]
+		#In the dark, a follower sometimes waits for
+		#you somewhere up high.
+		enabled = true
+		#Chance of a perched follower on each roll
+		#(0-1, 1 = every roll).
+		#Only at night or underground.
+		#Range: 0.0 ~ 1.0
+		chance = 0.05
+		#How often to roll for a perched follower
+		#(20-24000 ticks, 20 = 1 second).
+		#Range: 20 ~ 24000
+		checkInterval = 600
+		#How long you can look at it before it's gone
+		#(5-200 ticks, 20 = 1 second).
+		#Range: 5 ~ 200
+		lookTicks = 20
+		#How long it waits if nobody looks (200-6000
+		#ticks, higher = longer).
+		#Range: 200 ~ 6000
+		lifetimeTicks = 1200
+		#How often it picks a spot near your bed when
+		#you're close to it (0-1, 0 = off).
+		#Only changes where it waits, not how often.
+		#Range: 0.0 ~ 1.0
+		homePreference = 0.7
+		#Chance a spotted follower comes down after
+		#you instead of vanishing (0-1, 0 = never).
+		#Range: 0.0 ~ 1.0
+		attackChance = 0.25
+		#Damage per bite (1-20, 2 = one heart).
+		#Off when Entity Causes Damage is off.
+		#Range: 1.0 ~ 20.0
+		attackDamage = 4.0
+		#How long it keeps coming before it gives up
+		#(100-6000 ticks, 20 = 1 second).
+		#Range: 100 ~ 6000
+		attackTimeTicks = 600
+
+	#The demon's sounds.
+	[general.sounds]
+		#Plays a creepy sound when they arrive.
+		playAmbientSound = true
+
+	#Debug info for tracking down bugs.
+	[general.logging]
+		#Prints debug info to the log. For tracking
+		#down bugs.
+		enableLogging = false
+

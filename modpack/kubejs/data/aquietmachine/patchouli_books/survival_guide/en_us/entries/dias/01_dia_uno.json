@@ -1,0 +1,13 @@
+{
+  "name": "Día 1 — Antes de Continuar",
+  "icon": "minecraft:torch",
+  "category": "aquietmachine:dias",
+  "sortnum": 0,
+  "advancement": null,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "No tenía nada. Ni un plan, ni una idea de hacia dónde caminar. Solo el instinto de meterme en la primera grieta en la tierra que pareciera lo bastante profunda como para que algo no me viera desde afuera.$(br2)$(br2)No construí nada esa primera noche. No hubo tiempo, ni manos firmes para intentarlo. Solo until until until esperar a que el cielo cambiara de color otra vez."
+    }
+  ]
+}

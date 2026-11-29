@@ -1,0 +1,25 @@
+
+["Nullspace Settings"]
+	# NONLINEAR mode enables Nullspace Looping (the ability for Nullspace exits to send you to previous Nullspaces or skip some Nullspaces entirely). LINEAR mode disables Nullspace Looping. NONLINEAR_DEAD mode enables Nullspace Looping and enables Dead End Nullspaces (extra Nullspaces that have no exits). LINEAR_DEAD mode disables Nullspace Looping and enables Dead End Nullspaces. [Default = NONLINEAR]
+	Mode = "NONLINEAR"
+	# Set to False to only teleport the player who touched the glitched blocks into Nullspaces. CURRENTLY NOT IMPLEMENTED [Default = true]
+	TeleportAll = true
+	# Set to False to disable having your Spawnpoint set when entering a Nullspace. [Default = true]
+	Spawnpoints = true
+
+	["Nullspace Settings".Spawning]
+		# Set to False to disable the spawning of Entities in the Nullspaces. [Default = true]
+		Entities = true
+
+	["Nullspace Settings".Items]
+		#Increase or Decrease this to change the range that items will search. Implemented values are 8, 16, 32, or 64 [Default=32]
+		"Item Ranges" = 32.0
+
+	["Nullspace Settings".Text]
+		# Set to False to disable the Titles that play when entering a Nullspace. [Default = true]
+		Titles = true
+		# Set to False to disable the Subtitles that tell you the number of the Nullspace you're in. [Default = true]
+		Subtitles = true
+		# Set to False to disable the Messages that play when entering a Nullspace. [Default = true]
+		Messages = true
+

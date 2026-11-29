@@ -1,0 +1,11 @@
+{
+  "name": "DOCUMENTO TÉCNICO — CLASIFICACIÓN RETIRADA",
+  "icon": "minecraft:iron_block",
+  "category": "aquietmachine:industria",
+  "sortnum": 3,
+  "advancement": null,
+  "pages": [
+    { "type": "patchouli:text", "text": "ADVERTENCIA DE PROTOCOLO$(br2)El siguiente contenido no es una anotación personal. Es un extracto de manual de operación recuperado." },
+    { "type": "patchouli:text", "text": "La energía nuclear no negocia con el descuido. Contención, refrigeración y blindaje no son sugerencias de diseño. Son la diferencia entre un recurso y un cráter." }
+  ]
+}

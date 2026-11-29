@@ -1,9 +1,0 @@
-{
-	"shown_reasons": {
-		"Create6Addons": true,
-		"IrlandaCoreBackDoor": true,
-		"MissingUnsupportedDependencies": true,
-		"MixinApply": true,
-		"ModuleResolution": true
-	}
-}

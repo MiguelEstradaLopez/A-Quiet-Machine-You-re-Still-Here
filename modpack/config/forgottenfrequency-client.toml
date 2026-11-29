@@ -1,0 +1,7 @@
+#Range: 0.0 ~ 2.0
+radioStaticVolume = 1.0
+#Range: 0.0 ~ 2.0
+atmosphericSoundVolume = 1.0
+visualDistortionEnabled = false
+screenEffectsEnabled = true
+

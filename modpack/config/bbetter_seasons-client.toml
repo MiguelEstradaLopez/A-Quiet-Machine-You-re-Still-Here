@@ -1,0 +1,27 @@
+#Show "Grows in" season lines on seed and crop tooltips.
+seasonalTooltips = true
+#Tint grass and leaves with the season's colour (set per season in its datapack JSON).
+seasonalColors = true
+
+#Date HUD widget.
+[hud]
+	#Show the date HUD. A consumer mod may turn this off and draw its own.
+	enabled = true
+	#Which screen corner the HUD anchors to.
+	#Allowed Values: TOP_LEFT, TOP_RIGHT, BOTTOM_LEFT, BOTTOM_RIGHT
+	corner = "TOP_RIGHT"
+	#Text scale of the HUD.
+	#Range: 0.25 ~ 4.0
+	scale = 1.0
+	#Pixel margin from the screen edge.
+	#Range: 0 ~ 256
+	margin = 4
+
+#Season transition screen (black fade on season change).
+[transition]
+	#Play the fade-to-black transition when the season changes.
+	enabled = true
+	#Total transition length in ticks (20 ticks = 1 second).
+	#Range: 20 ~ 400
+	durationTicks = 80
+

@@ -1,0 +1,194 @@
+{
+  "logging": {
+    "enableDebugLogging": false,
+    "traceMask": 0,
+    "enableModUpdateChatMessage": true,
+    "filteredTagView": true,
+    "registerCommands": true
+  },
+  "soundSystem": {
+    "cullInterval": 20,
+    "enableSoundPruning": true
+  },
+  "enhancedSounds": {
+    "enableEnhancedSounds": false,
+    "backgroundThreadWorkers": 0,
+    "enableMonoConversion": true,
+    "enableChannelReaper": false,
+    "enableOcclusionProcessing": true,
+    "occlusionSegments": 5,
+    "evaluateOnSoundThread": true,
+    "realismWavelength": true,
+    "realismFrequencyHz": 500.0,
+    "logAudioTrace": false,
+    "bandWeights": "0.21,0.17,0.15,0.13,0.11,0.09,0.08,0.06",
+    "bandFrequencies": "63,125,250,500,1000,2000,4000,8000",
+    "reverbRays": 32,
+    "reverbBounces": 4,
+    "reverbRayTraceDistance": 256,
+    "reverbIntensity": 1.0,
+    "enableWaterSoundDamping": true,
+    "waterSoundDamping": 0.95,
+    "waterSoundMuffle": 0.7
+  },
+  "soundOptions": {
+    "ambientVolumeScaling": 100,
+    "replaceThunderSounds": false,
+    "allowScarySounds": true,
+    "playBiomeMusicWhileCreative": false,
+    "displayToastMessagesForMusic": true,
+    "remapSounds": false,
+    "enableBackgroundThunder": false,
+    "enableBiomeSounds": false,
+    "footstepVolume": 1.0,
+    "biomeVolume": 1.0,
+    "playerEffectVolume": 1.0
+  },
+  "blockEffects": {
+    "blockEffectRange": 16,
+    "steamColumnEnabled": true,
+    "flameJetEnabled": true,
+    "bubbleColumnEnabled": true,
+    "firefliesEnabled": true,
+    "dustJetEnabled": true,
+    "fallingBlockDustEnabled": true,
+    "waterfallsEnabled": true,
+    "enableWaterfallSounds": false,
+    "enableWaterfallParticles": false,
+    "waterfallMaxVolume": 0.5,
+    "waterRippleStyle": "NONE",
+    "enableMagmaSteam": false,
+    "furnaceIgniteEnabled": true,
+    "enableEnchantTableSounds": true
+  },
+  "entityEffects": {
+    "entityEffectRange": 24,
+    "enableBowPull": true,
+    "enableProjectileBreakSounds": true,
+    "enableBreathEffect": false,
+    "enablePlayerToolbarEffect": true,
+    "enableToolbarBlockSounds": false,
+    "enableSwingEffect": true,
+    "enableBrushStepEffect": false,
+    "enablePlayerHeartbeatSound": true,
+    "playerHurtThreshold": 0.25,
+    "enablePlayerHungerSound": true,
+    "playerHungerThreshold": 8,
+    "enablePlayerJumpSound": true,
+    "enablePlayerLandSound": true,
+    "enableFootstepSounds": false,
+    "enableStopScuffSound": false,
+    "enableSneakFootstepSounds": false,
+    "enableCreatureFootstepSounds": false,
+    "inferFootstepMaterial": true,
+    "enableCraftingSound": true,
+    "enableFootprints": true,
+    "enableCreatureFootprints": true,
+    "footprintStyle": "LOWRES_SQUARE",
+    "showCritWords": true,
+    "showDamageNumbers": true
+  },
+  "popoffNumbers": {
+    "sizePercent": 60,
+    "growFactor": 128,
+    "peakTickTicks": 6,
+    "maxScalePercent": 400,
+    "driftPercent": 60,
+    "gravityPercent": 80,
+    "lifetimeTicks": 17
+  },
+  "footstepAccents": {
+    "enableAccents": false,
+    "enableArmorAccents": true,
+    "inferArmorClass": true,
+    "enableWetSurfaceAccents": true,
+    "enableFloorSqueaks": true
+  },
+  "particleTweaks": {
+    "suppressProjectileParticleTrails": false
+  },
+  "compassAndClockOptions": {
+    "enableClock": false,
+    "enableCompass": false,
+    "compassStyle": "TRANSPARENT_WITH_INDICATOR",
+    "scale": 1.0,
+    "enableTreasureDistance": true,
+    "enableLowDurabilityHighlight": true,
+    "lowDurabilityThreshold": 10
+  },
+  "fogOptions": {
+    "enableFogEffects": false,
+    "enableMorningFog": true,
+    "enableBiomeFog": true,
+    "enableWeatherFog": true,
+    "enableAfterRainFog": true,
+    "enableBedrockFog": true,
+    "enableElevationHaze": true,
+    "morningFogStartHour": 5.0,
+    "morningFogPeakHour": 6.0,
+    "morningFogEndHour": 8.0,
+    "morningFogDensity": 1.0,
+    "biomeFogDensity": 1.0,
+    "weatherFogDensity": 1.0
+  },
+  "weatherOptions": {
+    "enableGradedPrecipitation": true,
+    "gradedRainOverParticleRain": false,
+    "enableMaterialRainSounds": false,
+    "enableWaterDrips": false,
+    "enableIcicles": false,
+    "enableFoliageRainDrips": false,
+    "enableMorningDew": false,
+    "enableSnowCover": false,
+    "foliageDensity": 1.0,
+    "foliageScanRange": 16,
+    "enableDesertSandstorm": true,
+    "enableNetherDust": false,
+    "enableSkyEvents": false,
+    "enableOvercastSkyEvent": true,
+    "enableClearSkyEvent": true,
+    "enableBiomeFogColor": false,
+    "enableDistantHorizonsIntegration": false,
+    "disableFoliageLayersWithShaders": false
+  },
+  "wind": {
+    "particleWind": 0.0,
+    "fireSmoke": true,
+    "ambientPetals": false,
+    "ambientPollen": false,
+    "ambientLeaves": false,
+    "enableUnifiedWind": false,
+    "windVolumeScaling": 100,
+    "enableGaleEvents": false,
+    "galeIntervalDays": 3.5,
+    "galeDurationDays": 0.5,
+    "enableWindSounds": false,
+    "terrainSway": "OFF",
+    "enableShaderSway": false,
+    "enableSodiumSway": false,
+    "enableSwayLod": true,
+    "swayLodNear": 24,
+    "swayLodFar": 44,
+    "fireSwayUniform": false
+  },
+  "fireLight": {
+    "enableFireShaderLight": false
+  },
+  "heatHaze": {
+    "enableHeatHaze": false,
+    "enableLavaHaze": true,
+    "enableDesertHaze": true
+  },
+  "speechBubbles": {
+    "enableSpeechBubbles": false,
+    "enableEntityChat": false,
+    "speechBubbleDuration": 7.0,
+    "speechBubbleRange": 16
+  },
+  "auroraOptions": {
+    "enableAurora": true
+  },
+  "otherOptions": {
+    "playRandomSoundOnStartup": false
+  }
+}

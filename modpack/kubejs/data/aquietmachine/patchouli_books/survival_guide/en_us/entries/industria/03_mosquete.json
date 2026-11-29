@@ -1,0 +1,11 @@
+{
+  "name": "Pólvora y Poca Paciencia",
+  "icon": "minecraft:flint_and_steel",
+  "category": "aquietmachine:industria",
+  "sortnum": 2,
+  "advancement": null,
+  "pages": [
+    { "type": "patchouli:text", "text": "Un mosquete no perdona errores de cálculo, pero tampoco pide mucho para funcionar: pólvora, un cañón, algo de madera y la paciencia de recargarlo entre disparo y disparo." },
+    { "type": "patchouli:text", "text": "Hay quien ha llegado más lejos que esto. No las vas a encontrar escritas aquí. Eso lo dejo para quien se moleste en buscarlo." }
+  ]
+}

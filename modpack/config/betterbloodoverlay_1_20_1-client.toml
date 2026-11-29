@@ -1,0 +1,154 @@
+
+#Visual effects — all purely cosmetic, none affect gameplay
+[visuals]
+	#Falling blood-drip particles below fresh heavy wounds
+	dripParticles = true
+	#Red screen-edge vignette scaling with your wound severity
+	vignette = true
+	#Short blood splatters on the screen when taking heavy hits
+	screenSplats = true
+	#Blood pools forming on the ground under heavily bleeding entities
+	groundPools = true
+	#Blood splatter decals on nearby blocks for heavy hits
+	wallSplats = true
+	#Weapons look bloody for a while after melee hits (experimental)
+	bloodyWeapons = true
+	#Render blood on the skin's outer overlay layer (hat/jacket/sleeves/pants)
+	bloodOnSkinOverlay = true
+	#Maximum opacity of the vignette at full wound load
+	#Range: 0.0 ~ 1.0
+	vignetteMaxAlpha = 0.44999998807907104
+	#Scales how intense wounds look (amount/size of generated blood). 1.0 = normal
+	#Range: 0.1 ~ 2.0
+	bloodIntensity = 1.0
+	#Maximum number of blood pools rendered at once
+	#Range: 0 ~ 512
+	maxGroundPools = 64
+	#Maximum number of wall splatter decals rendered at once
+	#Range: 0 ~ 1024
+	maxWallSplats = 128
+	#Blood briefly flushes across your view after a close, bloody melee kill
+	bloodScreen = true
+	#Hold attack with a still-bloody weapon and aim at a wall to smear/"write" blood on it
+	#(purely visual). Note: in survival, attacking also breaks the block.
+	bloodWriting = true
+	#Heavily bleeding entities leave fading blood trails on the ground while moving
+	bloodTrails = true
+	#How MUCH blood the world gets: scales splatter count, pool size, death bursts and
+	#weapon puddles. 0 = none, 1.0 = realistic, up to 3.0 = very gory. Set in the setup screen too.
+	#Range: 0.0 ~ 3.0
+	bloodAmount = 1.0
+	#How long blood/decals stay before fading (pools, splatter, trails, drips, scars).
+	#1.0 = normal, lower = clears faster (0.1 = very fast, e.g. regeneration-themed
+	#packs), higher = lingers. Set in the setup screen too.
+	#Range: 0.1 ~ 4.0
+	bloodLifetime = 1.0
+	#Render body wounds on Epic Fight's animated combat models (only used when
+	#Epic Fight is installed). Turn off if wounds look distorted in battle mode —
+	#world blood (pools, splatter, drips) is unaffected.
+	epicFightWounds = true
+	#A small red mist puff when a wound closes from healing (potions/regeneration),
+	#as if the blood evaporates. Off by default.
+	healSmoke = false
+	#Blood-drip particle amount. 1.0 = the classic single drop, higher = bigger/chunkier clusters
+	#Range: 0.5 ~ 3.0
+	dripParticleScale = 1.0
+	#Max distance (blocks) at which wounds and decals are drawn. Lower = better performance with many wounded mobs
+	#Range: 8 ~ 64
+	woundRenderDistance = 24
+	#Bullet-hole decals on blocks shot with TACZ guns (only when TACZ is installed)
+	bulletHoles = true
+	#First-person feedback after YOUR close melee kill: a brief blood flush on the
+	#screen and a smear on your hand. The victim's own death blood is unaffected.
+	#Turn off if it looks like the player themselves is bleeding.
+	meleeKillFeedback = true
+	#Optional custom bullet-hole texture as a full resource location, e.g.
+	#"mypack:textures/misc/bullet_hole.png". Empty = the built-in generated texture.
+	#If the texture is missing/invalid the built-in one is used automatically (no crash).
+	bulletHoleTexture = ""
+	#Per-entity blood colour: entries "namespace:id=RRGGBB" (hex).
+	#Only recolours blood wounds (bruises/burns keep their look). Anything
+	#not listed bleeds classic red. Example: ["minecraft:enderman=8A2BE2"].
+	entityBloodColors = ["minecraft:enderman=8A2BE2"]
+
+	#Per-limb chance (%) that a body wound overlay actually shows on that limb.
+	#100 = always (default), 0 = never (that limb never shows skin blood).
+	#Decided once per wound, so it stays stable. Only affects the on-skin overlay.
+	[visuals.limbBlood]
+		#Head wound overlay chance %
+		#Range: 0.0 ~ 100.0
+		head = 100.0
+		#Torso wound overlay chance %
+		#Range: 0.0 ~ 100.0
+		torso = 100.0
+		#Left arm wound overlay chance %
+		#Range: 0.0 ~ 100.0
+		leftArm = 100.0
+		#Right arm wound overlay chance %
+		#Range: 0.0 ~ 100.0
+		rightArm = 100.0
+		#Left leg wound overlay chance %
+		#Range: 0.0 ~ 100.0
+		leftLeg = 100.0
+		#Right leg wound overlay chance %
+		#Range: 0.0 ~ 100.0
+		rightLeg = 100.0
+
+[setup]
+	#True once the first-launch preset screen was completed (reopen anytime with /bloodsetup)
+	setupDone = true
+	#FOR MODPACK CREATORS: ship a preset share code here (e.g. "BBO1:255:45:100:100:24")
+	#to pre-configure the blood look for your players. On first launch — while
+	#setupDone is still false — it is applied automatically and the setup screen is
+	#skipped. Players can still change everything later via /bloodsetup. Leave empty
+	#to show the normal first-launch chooser. Create codes via /bloodsetup -> Create your own.
+	defaultPreset = ""
+
+#Blood physics — flying droplets, surface flow, clotting and oxidation
+[physics]
+	#Seconds until blood on a surface clots (stops flowing, gel-like).
+	#Real blood: ~3-5 min; default is compressed for gameplay.
+	#Range: 3.0 ~ 900.0
+	clotSeconds = 45.0
+	#Seconds until surface blood has oxidised from red to dark brown
+	#(haemoglobin → methaemoglobin → hemichrome). Real: hours.
+	#Range: 10.0 ~ 7200.0
+	oxidizeSeconds = 240.0
+	#Seconds a dried stain stays before it fades away completely
+	#(also scaled by bloodLifetime).
+	#Range: 30.0 ~ 36000.0
+	stainLifetimeSeconds = 900.0
+	#Blood viscosity multiplier. Real blood ≈ 3-4× water. Higher = flows
+	#slower and forms thicker pools/rivulets; lower = runs more like water.
+	#Range: 0.2 ~ 5.0
+	viscosity = 1.0
+	#Launch speed multiplier for spatter droplets (how far blood flies).
+	#Range: 0.2 ~ 3.0
+	spatterVelocity = 1.0
+	#Number-of-droplets multiplier for spatter (performance vs. detail).
+	#Range: 0.1 ~ 4.0
+	dropletCount = 1.0
+	#Gravity multiplier for flying blood (1.0 = real 9.81 m/s²).
+	#Range: 0.2 ~ 3.0
+	gravity = 1.0
+	#Liquid blood flows on surfaces: spreads into pools, runs over edges,
+	#down walls in rivulets and beads/drips from ceilings.
+	surfaceFlow = true
+	#Severe fresh wounds spurt blood in heartbeat pulses (arterial jets).
+	arterialSpurts = true
+	#Swinging a bloody weapon flings drops off the blade in an arc (cast-off
+	#pattern) — the classic source of blood on ceilings and walls.
+	castOff = true
+	#Blood loss: heavy bleeding slowly greys and narrows your vision and
+	#speeds up the heartbeat; it recovers once the bleeding stops.
+	shockEffects = true
+	#Blood drops that fly into YOU land on your view as pixel splats that
+	#run down (instead of flying through the camera).
+	selfSpatter = true
+	#Maximum number of block faces carrying blood at once (memory/perf).
+	#Range: 64 ~ 4096
+	maxStainedFaces = 2048
+	#Maximum simultaneous flying blood droplets.
+	#Range: 50 ~ 4000
+	maxFlyingDrops = 600
+

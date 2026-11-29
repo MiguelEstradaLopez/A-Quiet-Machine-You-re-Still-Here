@@ -1,0 +1,11 @@
+{
+  "name": "Bajo Tierra Nada Es Solo Piedra",
+  "icon": "minecraft:cobblestone",
+  "category": "aquietmachine:intro",
+  "sortnum": 3,
+  "advancement": null,
+  "pages": [
+    { "type": "patchouli:text", "text": "Cuando picas suficiente tiempo bajo tierra, empiezas a notar cosas que preferirías no haber notado.$(br2)Un ruido que no debería estar ahí. Algo que se movió en la periferia, pero que ya no está cuando volteas." },
+    { "type": "patchouli:text", "text": "No sé si es la mina la que cambia, o si soy yo el que empieza a ver cosas después de tantas horas sin sol." }
+  ]
+}

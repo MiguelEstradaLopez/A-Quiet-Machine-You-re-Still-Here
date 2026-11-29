@@ -1,0 +1,20 @@
+
+#Common settings
+[common]
+
+	[common.controls]
+
+		[common.controls.search]
+			#Hide the injected search box when the actionable container slot count is at or below this value.
+			#Actionable container slots are non-player menu slots after configured slot exclusions are removed.
+			#Examples with defaults: hopper (5) and dispenser/dropper (9) hide search, chest (27) keeps search.
+			#Range: > 0
+			hideAtOrBelowActionableContainerSlots = 9
+
+		[common.controls.sortBy]
+			#Hide the injected sort-by toggle when the actionable container slot count is at or below this value.
+			#When sort-by is absent, the sort button shifts into the rightmost container-control position.
+			#Examples with defaults: hopper (5) and dispenser/dropper (9) hide sort-by, chest (27) keeps it.
+			#Range: > 0
+			hideAtOrBelowActionableContainerSlots = 9
+

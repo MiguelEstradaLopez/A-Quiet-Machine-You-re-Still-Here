@@ -1,0 +1,12 @@
+{
+  "name": "Antes de Continuar",
+  "icon": "minecraft:torch",
+  "category": "aquietmachine:intro",
+  "sortnum": 0,
+  "advancement": null,
+  "pages": [
+    { "type": "patchouli:text", "text": "Esto no es un tutorial.$(br2)Nadie diseñó este mundo para que sobrevivas. Simplemente existe, y tú estás en él." },
+    { "type": "patchouli:text", "text": "Lo que sigue no son instrucciones. Son cosas que alguien anotó antes de ti, en los márgenes de sus propios errores.$(br2)Puede que te ahorren una muerte inútil. Puede que no." },
+    { "type": "patchouli:text", "text": "El resto — lo que de verdad importa — lo averiguas tú. Como todos los demás." }
+  ]
+}

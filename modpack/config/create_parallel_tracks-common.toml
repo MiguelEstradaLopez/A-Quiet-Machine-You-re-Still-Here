@@ -1,0 +1,3 @@
+#Enable automatic parallel track placement.
+enableParallelPlacement = true
+

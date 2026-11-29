@@ -1,0 +1,151 @@
+
+[disc_chest_loot]
+	#Enable adding the music disc to chest loot
+	enabled = true
+	#How often to add the disc (0=never, 1=always)
+	#Range: 0.0 ~ 1.0
+	chance = 0.025
+	#Which mods' chests can get the disc
+	whitelist_namespaces = ["minecraft"]
+	#Specific chests where the disc can appear
+	whitelist_loot_tables = ["minecraft:chests/abandoned_mineshaft", "minecraft:chests/buried_treasure", "minecraft:chests/desert_pyramid", "minecraft:chests/igloo_chest", "minecraft:chests/jungle_temple", "minecraft:chests/nether_bridge", "minecraft:chests/pillager_outpost", "minecraft:chests/shipwreck_supply", "minecraft:chests/simple_dungeon", "minecraft:chests/stronghold_corridor", "minecraft:chests/stronghold_crossing", "minecraft:chests/underwater_ruin_big", "minecraft:chests/underwater_ruin_small", "minecraft:chests/village/village_cartographer", "minecraft:chests/village/village_tannery"]
+
+[api_keys]
+	#Optional Groq API key for persistent LLM sign responses. Leave blank to disable Groq unless a temporary key, JVM property, or environment variable is provided.
+	groq_api_key = ""
+	#Optional AssemblyAI API key for persistent voice transcription. Leave blank to disable AssemblyAI unless a runtime key is provided.
+	assembly_ai_api_key = ""
+	#If true, the server or LAN host uses the keys above for everyone who joins.
+	#This is the simple setup most servers want: friends do not need to set up their own Groq or AssemblyAI keys.
+	#If false in multiplayer, the host keys are not shared with everyone. Players without a server-side runtime key just get the built-in sign lines and no AssemblyAI transcription.
+	use_server_api_keys_for_multiplayer = true
+
+[burning_base_event]
+	#Enable the burning base event.
+	enabled = true
+	#If true, event can happen once per world. If false, it can happen repeatedly.
+	once_per_world = true
+
+[horror_intensity]
+	#Controls how aggressive and frequent Alex's events are.
+	#CALM    — slower buildup, longer silences, good for long multiplayer sessions.
+	#NORMAL  — the default balanced experience.
+	#INTENSE — ~30% faster escalation, narrative gates require only 1 hint.
+	#NIGHTMARE — ~70% faster escalation, compressed for short sessions or YouTubers.
+	preset = "NIGHTMARE"
+
+[signs]
+	#Shortest time, in minutes, between two of Alex's signs in the same area (about 64 blocks).
+	#Shared by everyone nearby, so friends playing together do not each get their own signs on top of each other.
+	#Higher means fewer signs. 0 removes the limit.
+	#Replies when a player talks to Alex, and signs an event needs to finish, are never blocked.
+	#Range: 0 ~ 1440
+	minutes_between_signs = 10
+
+[events]
+	#Events listed here never happen. Everything else in the mod keeps working.
+	#Example: disabled_events = ["NECK_SNAP", "SKY_TELEPORT"]
+	#Test commands can still start a disabled event, so you can check what it is.
+	#
+	#Event names and what they do:
+	#NECK_SNAP - Your head is suddenly twisted around, you take 3 hearts of damage, and Alex is standing right there. Only happens where she has room to stand behind you.
+	#SKY_TELEPORT - You are teleported high into the sky with Alex, then brought back down safely.
+	#INVISIBLE_PUSH - Something unseen shoves you while you stand at a cliff edge.
+	#MASSIVE_NULL_EVENT - Null and Alex appear; Null chases you and can hurt you.
+	#BEHIND_YOU - In a cave, Alex appears behind you for a turn-around scare.
+	#RIGHT_BEHIND_YOU - You hear Alex right behind you; turn around twice and she is there.
+	#ALEX_BOLT - While you strip mine, Alex appears when you turn around.
+	#HEAD_TURN - Alex stands with her back to you. Get close and her head snaps all the way round with a crack while her body stays put; she runs at you, hurts you and blinds you. When you can see again, the mobs around you do the same. Rarely, her head only turns while you are not looking.
+	#ICE_CEILING - Swimming just under the surface, you find Alex standing on the water above you, laughing. Her Frost Walker ice follows you wherever you swim so you cannot come up; at two hearts she is gone, and her ice with her.
+	#BOAT_KNOCK - Out on the ocean in a boat, something knocks on the hull from under the water and the boat lurches; then it knocks again from the other side.
+	#BOAT_WEIGHT - Out on the ocean in a boat, a splash behind you and the boat slows down, as if someone heavy climbed in.
+	#BOAT_PASSENGER - Out on the ocean in a boat, it slows down and Alex is sitting in the seat behind you. Look away and she is gone.
+	#SEA_WALK - At night on the ocean, Alex walks toward your boat on the water itself. When she reaches you she breaks the boat and keeps it, laughs and is gone.
+	#CRAWLING_TUNNEL - Alex crawls toward you through a low tunnel, then blinds you for a moment.
+	#TUNNEL_PASS_BY - Alex sprints across the exit of a cramped space.
+	#STRIP_MINING_TRAP - Your strip mine becomes a trap you have to escape (needs Cave Dweller or The Anomaly).
+	#CAVE_SILHOUETTE - Alex stands at the end of a cave tunnel, then backs away into the dark.
+	#CAVE_CRY - Distant crying echoes through a cave.
+	#GHOST_MINING - Underground, you hear someone else mining, and blocks really break.
+	#MIRRORED_MINING - Your own mining sounds echo back right after you mine.
+	#DEFORMED_ALEX_SIGHTING - Deformed Alex stands far away in a dark spot.
+	#DEFORMED_ALEX_REACH - Deformed Alex reaches for you in a cave.
+	#ALEX_DISTANT_GLIMPSE - Alex is seen far away in the distance.
+	#STALKER_TREE_PEEK - Alex peeks at you from behind a tree.
+	#ALEX_WINDOW_PEEK - Alex peeks at you from the side of a window.
+	#ALEX_THROW - Alex holds the Goat Man (or a chicken) helpless in the air; come too close or stare and she throws it at you.
+	#HEROBRINE_STANDOFF - Herobrine backs away from Alex, sword raised, as she walks at him with her scythe; once he runs out of ground, she slashes.
+	#STAIRWAY_PEEK - Climbing stairs out of a mine, you see Alex's head peeking round the edge of the exit.
+	#SHES_WATCHING - Alex is standing near your bed when you wake up.
+	#DOOR_KNOCK - Someone knocks on your door, and later pounds on it.
+	#FOOTSTEPS_BEHIND - Footsteps come up behind you.
+	#FAKE_PLAYER - A fake copy of a player shows up and wanders around. Catch it and Alex signs it: "that was me".
+	#STALKER - A fake copy of a player hides behind cover and slips away when you look.
+	#THE_ONE_WHO_STAYED - Multiplayer: a fake copy of a friend who just left comes back and talks to you (needs a Groq key).
+	#LOG_PLAYER_SIGHTING - A player-shaped figure made of logs stands among the trees.
+	#HUMANOID_PET - A player-shaped dog or cat charges at you out of the trees.
+	#HAUNTED_IRON_GOLEM - An iron golem follows you, stares, and suddenly rushes at you.
+	#HEROBREE_COW - A Herobrine cow shows up in your cow farm.
+	#STARING_ENTITY - A chicken or a white-eyed cat quietly stares at you.
+	#THEY_ARE_WATCHING_T2 - Nearby animals and mobs all turn to watch you.
+	#THEY_ARE_WATCHING_T3 - A stronger version of THEY_ARE_WATCHING_T2.
+	#HORSE_FREEZE - A nearby horse freezes in place and stares at you for a while.
+	#MOB_ALERT - One or two far-away monsters notice you and come for you.
+	#MISSING_FAVORITE_ITEM - One of your favorite items goes missing for a while, then comes back.
+	#PHOTO_MEMORY - Photo frames with pictures Alex secretly took of you appear at your home (needs Exposure).
+	#VOICE_ECHO - Alex plays back a recording of your own voice and leaves "i like your voice" behind you (needs Simple Voice Chat).
+	#HOME_REPLICA - A haunted copy of your house appears in the sky.
+	#INVITATION_TRAIL - Signs with coordinates lead you along a trail to a hidden place.
+	#STRUCTURE_THROW - After you have been inside two Large Warped Towers, Alex lifts the third one you look at into the sky, stares you down up close, and throws it at you. Kill too many animals and she does the same with the next From the Fog ocean pyramid you look at. It kills you. Without the towers she may throw a huge rock.
+	#TWILIGHT_INVITATION - Needs Twilight Forest. Out in the wild, far from any base, a portal ringed with poppies opens ahead, Alex offers you a poppy, and a circle of Nulls closes in. Go through the portal or be kicked from the server.
+	#MIDNIGHT_GROVE - A sign asks you to meet them in a leafless grove at midnight. Look up at a treetop there and they all appear, standing still on the bare trees and watching you (From the Fog grove if installed, otherwise one Alex builds).
+	#LAVA_PIT - A lava pit appears behind you with Alex and Herobrine standing in it, and a sign ahead says "look around you". One pit per player, and it stays put until you find it. The hole they leave drops into a hallway where Deformed Alex chases you.
+	#MOOG_CITY - A cursed song plays with timed effects, including a short grayscale rewind.
+	#MOON_EYES_NIGHT - A special night where every mob stops and stares at the moon.
+	#ALEX_LOOKS_DOWN - A night nobody can sleep through: the moon is gone and her footsteps come closer. A giant Alex rises behind the land in red-purple lightning, scoops you up (tearing off your roof if needed) and flicks you hundreds of blocks away. You land alive on half a heart; her footprints stay in the ground.
+	#LEAFLESS_HARD_CUT - The leaves of a whole forest around you vanish at once.
+	#LIGHTNING - Lightning strikes near you (thunder if you are underground).
+	#ALEX_THEME_RAIN - Alex's theme music plays while it rains.
+	#WHISPERING_SPIRITS - A circle of white eyes surrounds you in an open field (needs Whispering Spirits).
+	#HORROR_SUMMON - Alex appears holding a spawn egg and a monster from Intense Horror spawns (needs Intense Horror).
+	#HEROBRINE_BRIDGE_GLIMPSE - Alex appears next to Herobrine (needs a Herobrine mod).
+	#ANOMALY_RUN_WARNING - Alex warns you to run, then an Anomaly chases you (needs The Anomaly).
+	#ANOMALY_VOID_STAIRWAY - A staircase leading down toward the void appears (needs The Anomaly).
+	#ANOMALY_TREE_PEEK - A dark Alex and an Anomaly shadow peek at you from behind a tree (needs The Anomaly).
+	#SIGN_AMBIENT - Alex leaves signs behind you on her own.
+	#SIGN_LISTENING - Alex answers with a sign when you talk to her.
+	#CAVE_AMBIANCE_SOUND - A creepy cave sound plays while you are underground.
+	#ALEX_SUDDEN_BREATH - A sudden breath right behind you.
+	#ALEX_BREATHING_SOUND - Slow breathing somewhere near you.
+	disabled_events = []
+
+[creator_showcase]
+	#Prefer scheduled event families the player has not experienced yet when they are otherwise eligible.
+	#This never bypasses event safety, world-context, cooldown, or narrative requirements.
+	#On by default since 1.2.0 (switched on once for existing configs too); set to false to turn it off.
+	enabled = true
+
+[standalone_alex_spotting]
+	#Enable standalone Alex spotting controller.
+	enabled = true
+	#Standalone Alex spotting rarity preset.
+	#Valid values: common, uncommon, rare
+	rarity = "uncommon"
+
+[nicknames]
+	#Let Alex learn what players call each other in chat (after three consistent sightings) and use it on signs.
+	#Learned names are saved with the world. Players can run /alex forget to wipe theirs.
+	learn_from_chat = true
+
+[taken_favorite]
+	#Taken Favorite (needs Twilight Forest): minutes a player must spend near one mob before Alex takes it.
+	#Trades, feeding, riding and taming count extra. Switch the event off with disabled_events = ["TAKEN_FAVORITE"].
+	#Range: 1 ~ 10000
+	minutes_near = 90
+	#In-game days that time must be spread over.
+	#Range: 1 ~ 365
+	different_days = 3
+	#How many times more time than with any other mob, so it is clearly the one.
+	#Range: 1.0 ~ 100.0
+	lead_over_next = 3.0
+

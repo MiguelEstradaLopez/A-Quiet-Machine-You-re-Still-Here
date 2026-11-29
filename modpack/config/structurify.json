@@ -1,0 +1,273 @@
+{
+    "config_version":  "2.0.43",
+    "config_datetime":  "2026-11-26_15-25-32",
+    "general":  {
+                    "prevent_structure_overlap":  true,
+                    "overlap_padding":  2,
+                    "enable_global_spacing_and_separation_modifier":  true,
+                    "global_spacing_and_separation_modifier":  1.5
+                },
+    "structure_namespaces":  [
+
+                             ],
+    "structures":  [
+
+                   ],
+    "structure_sets":  [
+                           {
+                               "name":  "wollcrafters_horror_structures:house_1",
+                               "spacing":  420,
+                               "override_global_spacing_and_separation_modifier":  true,
+                               "separation":  388
+                           },
+                           {
+                               "name":  "create_easy_structures:big_1",
+                               "spacing":  270,
+                               "override_global_spacing_and_separation_modifier":  true,
+                               "separation":  111
+                           },
+                           {
+                               "name":  "create_easy_structures:camp_3",
+                               "spacing":  270,
+                               "override_global_spacing_and_separation_modifier":  true,
+                               "separation":  111
+                           },
+                           {
+                               "name":  "create_easy_structures:camp_2",
+                               "spacing":  270,
+                               "override_global_spacing_and_separation_modifier":  true,
+                               "separation":  111
+                           },
+                           {
+                               "name":  "create_structures_arise:createcushercrane",
+                               "spacing":  720,
+                               "override_global_spacing_and_separation_modifier":  true,
+                               "separation":  88
+                           },
+                           {
+                               "name":  "create_rustic_structures:rustic_smithy",
+                               "spacing":  144,
+                               "override_global_spacing_and_separation_modifier":  true,
+                               "separation":  72
+                           },
+                           {
+                               "name":  "create_structures_arise:deadlordshouse",
+                               "spacing":  225,
+                               "override_global_spacing_and_separation_modifier":  true,
+                               "separation":  66
+                           },
+                           {
+                               "name":  "create_rustic_structures:rustic_barn",
+                               "spacing":  192,
+                               "override_global_spacing_and_separation_modifier":  true,
+                               "separation":  96
+                           },
+                           {
+                               "name":  "wollcrafters_horror_structures:house_4",
+                               "spacing":  540,
+                               "override_global_spacing_and_separation_modifier":  true,
+                               "separation":  508
+                           },
+                           {
+                               "name":  "create_structures_arise:towerofochrum",
+                               "spacing":  810,
+                               "override_global_spacing_and_separation_modifier":  true,
+                               "separation":  45
+                           },
+                           {
+                               "name":  "create_structures_arise:honey_pit",
+                               "spacing":  780,
+                               "override_global_spacing_and_separation_modifier":  true,
+                               "separation":  60
+                           },
+                           {
+                               "name":  "create_easy_structures:house_4",
+                               "spacing":  360,
+                               "override_global_spacing_and_separation_modifier":  true,
+                               "separation":  148
+                           },
+                           {
+                               "name":  "create_structures_arise:pillager_boat",
+                               "spacing":  675,
+                               "override_global_spacing_and_separation_modifier":  true,
+                               "separation":  315
+                           },
+                           {
+                               "name":  "create_structures_arise:darkcastle",
+                               "spacing":  450,
+                               "override_global_spacing_and_separation_modifier":  true,
+                               "separation":  315
+                           },
+                           {
+                               "name":  "wollcrafters_horror_structures:house_3",
+                               "spacing":  508,
+                               "override_global_spacing_and_separation_modifier":  true,
+                               "separation":  480
+                           },
+                           {
+                               "name":  "create_structures_arise:obsidiantemple",
+                               "spacing":  270,
+                               "override_global_spacing_and_separation_modifier":  true,
+                               "separation":  66
+                           },
+                           {
+                               "name":  "create_easy_structures:freight_station",
+                               "spacing":  300,
+                               "override_global_spacing_and_separation_modifier":  true,
+                               "separation":  148
+                           },
+                           {
+                               "name":  "create_structures_arise:windmill",
+                               "spacing":  540,
+                               "override_global_spacing_and_separation_modifier":  true,
+                               "separation":  60
+                           },
+                           {
+                               "name":  "create_structures_arise:createairdrop",
+                               "spacing":  405,
+                               "override_global_spacing_and_separation_modifier":  true,
+                               "separation":  135
+                           },
+                           {
+                               "name":  "create_structures_arise:pillagersteampunkairship",
+                               "spacing":  675,
+                               "override_global_spacing_and_separation_modifier":  true,
+                               "separation":  225
+                           },
+                           {
+                               "name":  "create_structures_arise:createfluidtank",
+                               "spacing":  540,
+                               "override_global_spacing_and_separation_modifier":  true,
+                               "separation":  180
+                           },
+                           {
+                               "name":  "create_easy_structures:house_2",
+                               "spacing":  360,
+                               "override_global_spacing_and_separation_modifier":  true,
+                               "separation":  148
+                           },
+                           {
+                               "name":  "create_structures_arise:create_bastion",
+                               "spacing":  450,
+                               "override_global_spacing_and_separation_modifier":  true,
+                               "separation":  45
+                           },
+                           {
+                               "name":  "create_easy_structures:factory_1",
+                               "spacing":  360,
+                               "override_global_spacing_and_separation_modifier":  true,
+                               "separation":  148
+                           },
+                           {
+                               "name":  "apotheosis:tower_main",
+                               "spacing":  117,
+                               "override_global_spacing_and_separation_modifier":  true,
+                               "separation":  66
+                           },
+                           {
+                               "name":  "create_easy_structures:big_2",
+                               "spacing":  270,
+                               "override_global_spacing_and_separation_modifier":  true,
+                               "separation":  111
+                           },
+                           {
+                               "name":  "create_structures_arise:crimsite_tower",
+                               "spacing":  675,
+                               "override_global_spacing_and_separation_modifier":  true,
+                               "separation":  9
+                           },
+                           {
+                               "name":  "explorify:taverns",
+                               "spacing":  162,
+                               "override_global_spacing_and_separation_modifier":  true,
+                               "separation":  81
+                           },
+                           {
+                               "name":  "create_structures_arise:chocolate_pit",
+                               "spacing":  780,
+                               "override_global_spacing_and_separation_modifier":  true,
+                               "separation":  60
+                           },
+                           {
+                               "name":  "create_easy_structures:house_3",
+                               "spacing":  360,
+                               "override_global_spacing_and_separation_modifier":  true,
+                               "separation":  148
+                           },
+                           {
+                               "name":  "explorify:dark_forest_settlements",
+                               "spacing":  144,
+                               "override_global_spacing_and_separation_modifier":  true,
+                               "separation":  72
+                           },
+                           {
+                               "name":  "alexhorror:lived_in_house",
+                               "spacing":  336,
+                               "override_global_spacing_and_separation_modifier":  true,
+                               "separation":  120
+                           },
+                           {
+                               "name":  "create_structures_arise:createminiskyvillage",
+                               "spacing":  720,
+                               "override_global_spacing_and_separation_modifier":  true,
+                               "separation":  132
+                           },
+                           {
+                               "name":  "minecraft:villages",
+                               "spacing":  204,
+                               "override_global_spacing_and_separation_modifier":  true,
+                               "separation":  48
+                           },
+                           {
+                               "name":  "create_structures_arise:createmonsterroom",
+                               "spacing":  405,
+                               "override_global_spacing_and_separation_modifier":  true,
+                               "separation":  9
+                           },
+                           {
+                               "name":  "create_structures_arise:createhouse",
+                               "spacing":  720,
+                               "override_global_spacing_and_separation_modifier":  true,
+                               "separation":  420
+                           },
+                           {
+                               "name":  "create_structures_arise:createcontainer",
+                               "spacing":  540,
+                               "override_global_spacing_and_separation_modifier":  true,
+                               "separation":  135
+                           },
+                           {
+                               "name":  "create_easy_structures:windmill",
+                               "spacing":  360,
+                               "override_global_spacing_and_separation_modifier":  true,
+                               "separation":  88
+                           },
+                           {
+                               "name":  "wollcrafters_horror_structures:house_2",
+                               "spacing":  360,
+                               "override_global_spacing_and_separation_modifier":  true,
+                               "separation":  328
+                           },
+                           {
+                               "name":  "create_easy_structures:factory_2",
+                               "spacing":  360,
+                               "override_global_spacing_and_separation_modifier":  true,
+                               "separation":  148
+                           },
+                           {
+                               "name":  "create_rustic_structures:rustic_windmill",
+                               "spacing":  144,
+                               "override_global_spacing_and_separation_modifier":  true,
+                               "separation":  72
+                           },
+                           {
+                               "name":  "create_easy_structures:camp_1",
+                               "spacing":  270,
+                               "override_global_spacing_and_separation_modifier":  true,
+                               "separation":  111
+                           }
+                       ],
+    "structure_template_pools":  [
+
+                                 ]
+}

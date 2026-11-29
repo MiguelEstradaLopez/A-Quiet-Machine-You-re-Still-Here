@@ -1,0 +1,10 @@
+{
+  "name": "Manual de Supervivencia",
+  "landing_text": "No eres un elegido. Eres un cuerpo que aprende a resistir, una voluntad que no se rinde aunque el mundo se niegue a tener sentido.",
+  "model": "patchouli:book_red",
+  "text_color": "313926",
+  "header_color": "50e29c",
+  "book_texture": "patchouli:textures/gui/book_red.png",
+  "extend": false,
+  "show_progress": false
+}

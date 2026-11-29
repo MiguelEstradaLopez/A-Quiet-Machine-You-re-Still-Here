@@ -1,0 +1,11 @@
+
+[fermenting_acceleration]
+	#Whether fermenting jars placed on a Create: Central Kitchen blaze stove ferment faster based on the stove heat level.
+	enableBlazeStoveFermentingAcceleration = true
+	#Fermenting speed multiplier when the blaze stove is normally burning. Matches Create: Central Kitchen's FADING/KINDLED blaze status.
+	#Range: 1.0 ~ 64.0
+	normalBurningFermentingSpeedMultiplier = 2.0
+	#Fermenting speed multiplier when the blaze stove is super-heated.
+	#Range: 1.0 ~ 64.0
+	seethingFermentingSpeedMultiplier = 4.0
+

@@ -1,0 +1,12 @@
+{
+  "dayFogDistance": 10.0,
+  "nightFogDistance": 4.0,
+  "renderDistance": 8,
+  "voidFogDistance": 3.0,
+  "voidFogYLevel": 0,
+  "dynamicLightEnabled": true,
+  "noStarsEnabled": true,
+  "flickeringLightEnabled": true,
+  "voidFogEnabled": true,
+  "showConfigButton": true
+}

@@ -1,0 +1,17 @@
+
+#Renderer fallback. LEGACY restores the complete 1.6.1 billboard renderer.
+[fallback]
+	#Allowed Values: ARTICULATED, LEGACY
+	watcherRenderer = "ARTICULATED"
+
+#Distance-eased daytime stalking screen and sound effect.
+[daytimeProximity]
+	#Enables the daytime stalking desaturation post-process. Can also be changed in-game with /theunseen desaturation enable|disable.
+	desaturationEnabled = true
+	#Distance in blocks where the stalking atmosphere begins.
+	#Range: 8.0 ~ 64.0
+	startDistance = 26.0
+	#Distance in blocks where desaturation and sound reach maximum strength.
+	#Range: 1.0 ~ 12.0
+	maximumDistance = 4.0
+

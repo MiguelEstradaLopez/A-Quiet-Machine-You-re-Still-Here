@@ -1,0 +1,17 @@
+{
+  "name": "Día 6",
+  "icon": "minecraft:barrier",
+  "category": "aquietmachine:dias",
+  "sortnum": 5,
+  "advancement": null,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Quedaba poco mineral en la vena que había estado trabajando toda la semana, y en vez de irme, cavé un poco más. Solo un poco más. La radio estaba en silencio esa noche, lo cual, ahora que lo pienso, debería haberme dicho algo."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "No anoté nada después de esto."
+    }
+  ]
+}

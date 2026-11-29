@@ -1,0 +1,12 @@
+{
+  "name": "La Mente También se Rompe",
+  "icon": "minecraft:soul_torch",
+  "category": "aquietmachine:intro",
+  "sortnum": 1,
+  "advancement": null,
+  "pages": [
+    { "type": "patchouli:text", "text": "Hay quienes hablan solos en la oscuridad. No por locura — o no solo por eso — sino porque el silencio, cuando dura demasiado, empieza a rellenar los espacios vacíos con lo que sea que tenga a mano." },
+    { "type": "patchouli:text", "text": "La lluvia tampoco ayuda. Ni las noches en las que no se ve el final del túnel que estás cavando.$(br2)No sé explicarlo mejor que eso. Solo sé que algunas noches vuelvo con menos de lo que salí." },
+    { "type": "patchouli:text", "text": "La luz ayuda. No cura nada — nada cura del todo — pero ayuda a que la cabeza deje de rellenar los huecos por su cuenta." }
+  ]
+}
